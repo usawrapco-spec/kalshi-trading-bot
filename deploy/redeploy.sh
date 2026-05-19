@@ -34,5 +34,19 @@ fi
 echo "[redeploy] Restarting scraper bot..."
 systemctl restart kalshi-bot
 
+# === Cross-arb service: install and start if not already present ===
+CROSS_ARB_SERVICE=/etc/systemd/system/kalshi-cross-arb.service
+if [[ ! -f "${CROSS_ARB_SERVICE}" ]]; then
+    echo "[redeploy] Installing kalshi-cross-arb service..."
+    cp "${INSTALL_DIR}/deploy/kalshi-cross-arb.service" "${CROSS_ARB_SERVICE}"
+    systemctl daemon-reload
+    systemctl enable kalshi-cross-arb
+    systemctl start kalshi-cross-arb
+    echo "[redeploy] kalshi-cross-arb started."
+else
+    echo "[redeploy] Restarting kalshi-cross-arb..."
+    systemctl restart kalshi-cross-arb
+fi
+
 echo "[redeploy] Done. Service status:"
-systemctl --no-pager status kalshi-bot
+systemctl --no-pager status kalshi-bot kalshi-cross-arb
