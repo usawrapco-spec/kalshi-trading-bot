@@ -111,6 +111,11 @@ def parse_event_to_strikes(event: dict) -> dict:
         if yes_ask <= 0 or yes_bid <= 0:
             continue
 
+        # CLOB token IDs: index 0 = YES outcome, index 1 = NO outcome
+        clob_tokens = m.get("clobTokenIds") or []
+        yes_token_id = clob_tokens[0] if len(clob_tokens) > 0 else None
+        no_token_id = clob_tokens[1] if len(clob_tokens) > 1 else None
+
         strikes.append({
             "strike": strike_val,
             "yes_bid": yes_bid,
@@ -118,6 +123,8 @@ def parse_event_to_strikes(event: dict) -> dict:
             "no_bid": round(1.0 - yes_ask, 4),
             "no_ask": round(1.0 - yes_bid, 4),
             "market_id": m.get("id") or m.get("conditionId"),
+            "yes_token_id": yes_token_id,
+            "no_token_id": no_token_id,
             "question": q,
         })
 
