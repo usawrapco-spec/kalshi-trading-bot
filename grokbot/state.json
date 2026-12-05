@@ -1,15 +1,43 @@
 {
- "updated": "2026-12-05T10:03:38Z",
+ "updated": "2026-12-05T10:04:07Z",
  "bankroll_start": 100.0,
- "cash": 100.0,
- "open_value": 0,
- "equity": 100.0,
+ "cash": 98.49,
+ "open_value": 1.44,
+ "equity": 99.93,
  "realized_pnl": 0.0,
  "trades_closed": 0,
  "wins": 0,
  "losses": 0,
  "win_rate": null,
- "open_positions": [],
+ "open_positions": [
+  {
+   "id": "47507434313",
+   "ticker": "KXSOL15M-26DEC050515-15",
+   "title": "SOL price up in next 15 mins?",
+   "side": "yes",
+   "contracts": 2,
+   "entry": 0.74,
+   "bid": 0.72,
+   "ask": 0.74,
+   "minutes_left": 10.9,
+   "unrealized": -0.07,
+   "opened": "2026-12-05T10:04:07Z",
+   "note": "pipeline test"
+  }
+ ],
  "closed_positions": [],
- "recent_commands": []
+ "recent_commands": [
+  {
+   "cmd": "buy",
+   "contracts": 2,
+   "note": "pipeline test",
+   "ok": true,
+   "result": "bought 2 YES KXSOL15M-26DEC050515-15 @ $0.74 (fee $0.03) -> position 47507434313",
+   "run_id": "47507434313",
+   "side": "yes",
+   "ticker": "KXSOL15M-26DEC050515-15",
+   "ts": "2026-12-05T10:04:07Z",
+   "type": "cmd"
+  }
+ ]
 }

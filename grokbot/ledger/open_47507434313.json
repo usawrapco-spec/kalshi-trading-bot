@@ -1,0 +1,13 @@
+{
+ "close_time": "2026-12-05T10:15:00Z",
+ "contracts": 2,
+ "fee": 0.03,
+ "id": "47507434313",
+ "note": "pipeline test",
+ "price": 0.74,
+ "side": "yes",
+ "ticker": "KXSOL15M-26DEC050515-15",
+ "title": "SOL price up in next 15 mins?",
+ "ts": "2026-12-05T10:04:07Z",
+ "type": "open"
+}
