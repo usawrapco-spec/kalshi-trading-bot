@@ -1,0 +1,73 @@
+name: grokbot
+
+# Grok-controlled Kalshi PAPER trading bot. Code + data live on the `grokbot` branch.
+# - Every 5 min: settles resolved positions, refreshes live prices + scoreboard.
+# - On demand (Run workflow button / API): buy, sell, close_all — fills in ~30-60s.
+on:
+  schedule:
+    - cron: "*/5 * * * *"
+  workflow_dispatch:
+    inputs:
+      command:
+        description: "buy | sell | close_all | refresh"
+        type: choice
+        options: [refresh, buy, sell, close_all]
+        default: refresh
+      ticker:
+        description: "Kalshi market ticker (buy/sell)"
+        required: false
+      side:
+        description: "yes or no (buy)"
+        type: choice
+        options: ["yes", "no"]
+        default: "yes"
+      contracts:
+        description: "Contracts (buy)"
+        default: "1"
+      max_price:
+        description: "Max price per contract (buy)"
+        default: "0.99"
+      position:
+        description: "Position id to sell (blank = all on ticker)"
+        required: false
+      note:
+        description: "Reason for the trade"
+        required: false
+
+permissions:
+  contents: write
+
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: grokbot
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Run engine and save results
+        env:
+          CMD: ${{ inputs.command || 'refresh' }}
+          TICKER: ${{ inputs.ticker }}
+          SIDE: ${{ inputs.side }}
+          CONTRACTS: ${{ inputs.contracts }}
+          MAX_PRICE: ${{ inputs.max_price }}
+          POSITION: ${{ inputs.position }}
+          NOTE: ${{ inputs.note }}
+        run: |
+          git config user.name "grokbot"
+          git config user.email "grokbot@users.noreply.github.com"
+          for attempt in 1 2 3 4 5 6; do
+            git fetch -q origin grokbot
+            git reset -q --hard origin/grokbot
+            python grokbot/engine.py
+            git add -A grokbot
+            if git diff --cached --quiet; then echo "nothing to save"; exit 0; fi
+            git commit -q -m "grokbot: ${CMD} [skip ci]"
+            if git push -q origin HEAD:grokbot; then exit 0; fi
+            echo "another run saved first, retrying ($attempt)"; sleep $((attempt * 3))
+          done
+          exit 1
