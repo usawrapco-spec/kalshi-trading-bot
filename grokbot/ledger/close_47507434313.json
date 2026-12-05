@@ -1,9 +1,0 @@
-{
- "fee": 0.03,
- "note": "pipeline test",
- "position": "47507434313",
- "price": 0.72,
- "reason": "sell",
- "ts": "2026-12-05T10:04:29Z",
- "type": "close"
-}
