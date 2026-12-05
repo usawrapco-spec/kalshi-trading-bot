@@ -1,0 +1,12 @@
+{
+ "cmd": "sell",
+ "contracts": 1,
+ "note": "pipeline test",
+ "ok": true,
+ "result": "47507434313: sold 2 YES KXSOL15M-26DEC050515-15 @ $0.72 (P&L $-0.10)",
+ "run_id": "47507465365",
+ "side": "yes",
+ "ticker": "",
+ "ts": "2026-12-05T10:04:29Z",
+ "type": "cmd"
+}
