@@ -1,0 +1,15 @@
+{
+ "updated": "2026-12-05T09:39:53Z",
+ "bankroll_start": 100.0,
+ "cash": 100.0,
+ "open_value": 0,
+ "equity": 100.0,
+ "realized_pnl": 0.0,
+ "trades_closed": 0,
+ "wins": 0,
+ "losses": 0,
+ "win_rate": null,
+ "open_positions": [],
+ "closed_positions": [],
+ "recent_commands": []
+}

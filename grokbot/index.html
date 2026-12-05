@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Grokbot — Kalshi paper trading</title>
+<style>
+  :root{--bg:#0d1117;--card:#161b22;--line:#30363d;--txt:#e6edf3;--mut:#8b949e;--g:#3fb950;--r:#f85149;--b:#58a6ff}
+  *{box-sizing:border-box}
+  body{margin:0;background:var(--bg);color:var(--txt);font:14px/1.45 -apple-system,Segoe UI,Roboto,sans-serif}
+  .wrap{max-width:1400px;margin:0 auto;padding:20px}
+  header{display:flex;justify-content:space-between;align-items:baseline;flex-wrap:wrap;gap:8px;margin-bottom:16px}
+  h1{font-size:20px;margin:0} h2{font-size:15px;margin:22px 0 8px;color:var(--b)}
+  .mut{color:var(--mut);font-size:12px}
+  .cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:10px}
+  .card{background:var(--card);border:1px solid var(--line);border-radius:8px;padding:12px}
+  .card .l{color:var(--mut);font-size:11px;text-transform:uppercase;letter-spacing:.5px}
+  .card .v{font-size:22px;font-weight:700;margin-top:2px}
+  .g{color:var(--g)} .r{color:var(--r)}
+  table{width:100%;border-collapse:collapse;font-size:13px}
+  th{text-align:left;color:var(--mut);font-weight:600;padding:6px 8px;border-bottom:1px solid var(--line);white-space:nowrap}
+  td{padding:6px 8px;border-bottom:1px solid #21262d;vertical-align:top}
+  tr:hover td{background:#1c2128}
+  .scroll{max-height:480px;overflow:auto;border:1px solid var(--line);border-radius:8px}
+  button{background:#21262d;color:var(--txt);border:1px solid var(--line);border-radius:6px;padding:3px 9px;cursor:pointer;font-size:12px}
+  button:hover{border-color:var(--b)} button.y{color:var(--g)} button.n{color:var(--r)}
+  input{background:#0d1117;color:var(--txt);border:1px solid var(--line);border-radius:6px;padding:5px 8px;font-size:13px}
+  .bar{display:flex;gap:8px;align-items:center;flex-wrap:wrap}
+  #toast{position:fixed;right:16px;bottom:16px;background:var(--card);border:1px solid var(--b);border-radius:8px;padding:10px 14px;display:none;max-width:420px}
+  details{background:var(--card);border:1px solid var(--line);border-radius:8px;padding:10px 12px;margin-top:10px}
+  summary{cursor:pointer;color:var(--mut)}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <h1>🤖 Grokbot <span class="mut">Kalshi · paper money · Grok-controlled · no rules</span></h1>
+    <span class="mut" id="upd">loading…</span>
+  </header>
+
+  <div class="cards">
+    <div class="card"><div class="l">Equity</div><div class="v" id="eq">—</div></div>
+    <div class="card"><div class="l">Realized P&L</div><div class="v" id="pnl">—</div></div>
+    <div class="card"><div class="l">Cash</div><div class="v" id="cash">—</div></div>
+    <div class="card"><div class="l">Open value</div><div class="v" id="ov">—</div></div>
+    <div class="card"><div class="l">Closed trades</div><div class="v" id="nt">—</div></div>
+    <div class="card"><div class="l">Win rate</div><div class="v" id="wr">—</div></div>
+  </div>
+
+  <details>
+    <summary>Trading controls (optional — paste a GitHub token to buy/sell from this screen)</summary>
+    <div class="bar" style="margin-top:8px">
+      <input id="tok" type="password" placeholder="GitHub fine-grained token (Actions: read & write)" size="46">
+      <button onclick="saveTok()">Save on this device</button>
+      <button onclick="clearTok()">Forget</button>
+      <span class="mut">Contracts</span><input id="qty" value="1" size="3">
+      <span class="mut">Max price</span><input id="mx" value="0.99" size="4">
+      <button class="n" onclick="closeAll()">Close all positions</button>
+    </div>
+    <p class="mut">The token stays in this browser only and is sent only to api.github.com. Orders fill at the live price in ~30–60s.</p>
+  </details>
+
+  <h2>Open positions</h2>
+  <div class="scroll"><table id="open"></table></div>
+
+  <h2>Markets (watchlist)</h2>
+  <div class="bar"><input id="flt" placeholder="filter tickers…" oninput="renderCands()"><span class="mut" id="cc"></span></div>
+  <div class="scroll" style="margin-top:6px"><table id="cands"></table></div>
+
+  <h2>Closed trades</h2>
+  <div class="scroll"><table id="closed"></table></div>
+
+  <h2>Recent commands</h2>
+  <div class="scroll"><table id="cmds"></table></div>
+</div>
+<div id="toast"></div>
+
+<script>
+const REPO = "usawrapco-spec/kalshi-trading-bot";
+const RAW = `https://raw.githubusercontent.com/${REPO}/grokbot/grokbot/`;
+let STATE = null, CANDS = null;
+const $ = id => document.getElementById(id);
+const esc = s => String(s ?? "").replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const usd = (v, sign) => v == null ? "—" : (sign && v > 0 ? "+" : v < 0 ? "-" : "") + "$" + Math.abs(v).toFixed(2);
+const sid = s => String(s ?? "").replace(/[^A-Za-z0-9._-]/g, "");
+const cls = v => v > 0 ? "g" : v < 0 ? "r" : "";
+const px = v => v ? "$" + Number(v).toFixed(2) : "—";
+
+async function load() {
+  try {
+    const t = Date.now();
+    const [s, c] = await Promise.all([
+      fetch(RAW + "state.json?t=" + t).then(r => r.json()),
+      fetch(RAW + "candidates.json?t=" + t).then(r => r.json()),
+    ]);
+    STATE = s; CANDS = c; render();
+  } catch (e) { $("upd").textContent = "couldn't load data yet (" + e.message + ")"; }
+}
+
+function render() {
+  const s = STATE;
+  $("upd").textContent = "bot updated " + new Date(s.updated).toLocaleString() + " · page refreshes every 30s";
+  $("eq").textContent = usd(s.equity); $("eq").className = "v " + cls(s.equity - s.bankroll_start);
+  $("pnl").textContent = usd(s.realized_pnl, true); $("pnl").className = "v " + cls(s.realized_pnl);
+  $("cash").textContent = usd(s.cash); $("ov").textContent = usd(s.open_value);
+  $("nt").textContent = s.trades_closed; $("wr").textContent = s.win_rate == null ? "—" : s.win_rate + "%";
+
+  $("open").innerHTML = "<tr><th>ID</th><th>Market</th><th>Side</th><th>Qty</th><th>Entry</th><th>Bid now</th><th>Unrealized</th><th>Min left</th><th>Note</th><th></th></tr>" +
+    (s.open_positions.length ? s.open_positions.map(p => `<tr><td>${esc(p.id)}</td><td>${esc(p.ticker)}<div class="mut">${esc(p.title)}</div></td>
+      <td>${esc(p.side.toUpperCase())}</td><td>${p.contracts}</td><td>${px(p.entry)}</td><td>${px(p.bid)}</td>
+      <td class="${cls(p.unrealized)}">${usd(p.unrealized, true)}</td><td>${p.minutes_left ?? ""}</td><td>${esc(p.note)}</td>
+      <td><button onclick="sell('${sid(p.id)}')">Sell</button></td></tr>`).join("") : `<tr><td colspan="10" class="mut">No open positions</td></tr>`);
+
+  $("closed").innerHTML = "<tr><th>Closed</th><th>Market</th><th>Side</th><th>Qty</th><th>Entry</th><th>Exit</th><th>How</th><th>P&L</th><th>Note</th></tr>" +
+    (s.closed_positions.length ? s.closed_positions.map(p => `<tr><td>${esc(new Date(p.closed).toLocaleString())}</td><td>${esc(p.ticker)}</td>
+      <td>${esc(p.side.toUpperCase())}</td><td>${p.contracts}</td><td>${px(p.entry)}</td><td>${px(p.exit)}</td><td>${esc(p.reason)}</td>
+      <td class="${cls(p.pnl)}">${usd(p.pnl, true)}</td><td>${esc(p.note)}</td></tr>`).join("") : `<tr><td colspan="9" class="mut">No closed trades yet</td></tr>`);
+
+  $("cmds").innerHTML = "<tr><th>Time</th><th>Command</th><th>Result</th></tr>" +
+    (s.recent_commands.length ? s.recent_commands.map(c => `<tr><td>${esc(new Date(c.ts).toLocaleString())}</td><td>${esc(c.cmd)}</td>
+      <td class="${c.ok ? "" : "r"}">${c.ok ? "✅" : "❌"} ${esc(c.result)}</td></tr>`).join("") : `<tr><td colspan="3" class="mut">No commands yet</td></tr>`);
+  renderCands();
+}
+
+function renderCands() {
+  if (!CANDS) return;
+  const f = $("flt").value.trim().toUpperCase();
+  const rows = CANDS.markets.filter(m => !f || (m.ticker || "").includes(f));
+  $("cc").textContent = rows.length + " markets · prices as of " + new Date(CANDS.updated).toLocaleTimeString();
+  $("cands").innerHTML = "<tr><th>Market</th><th>YES bid/ask</th><th>NO bid/ask</th><th>Min left</th><th></th></tr>" +
+    rows.slice(0, 400).map(m => `<tr><td>${esc(m.ticker)}<div class="mut">${esc(m.title)}</div></td>
+      <td>${px(m.yes_bid)} / ${px(m.yes_ask)}</td><td>${px(m.no_bid)} / ${px(m.no_ask)}</td><td>${m.minutes_left ?? ""}</td>
+      <td><button class="y" onclick="buy('${sid(m.ticker)}','yes')">Buy YES</button> <button class="n" onclick="buy('${sid(m.ticker)}','no')">Buy NO</button></td></tr>`).join("");
+}
+
+// ── trading via GitHub workflow_dispatch ──
+const tok = () => localStorage.getItem("grokbot_tok") || "";
+function saveTok(){ localStorage.setItem("grokbot_tok", $("tok").value.trim()); $("tok").value = ""; toast("Token saved on this device"); }
+function clearTok(){ localStorage.removeItem("grokbot_tok"); toast("Token removed"); }
+function toast(m){ const t = $("toast"); t.textContent = m; t.style.display = "block"; setTimeout(() => t.style.display = "none", 6000); }
+
+async function dispatch(inputs) {
+  if (!tok()) { toast("Paste a GitHub token under Trading controls first"); return; }
+  const r = await fetch(`https://api.github.com/repos/${REPO}/actions/workflows/grokbot.yml/dispatches`, {
+    method: "POST",
+    headers: { "Authorization": "Bearer " + tok(), "Accept": "application/vnd.github+json" },
+    body: JSON.stringify({ ref: "main", inputs }),
+  });
+  if (r.status === 204) { toast(`Sent ${inputs.command} — fills in ~30–60s`); setTimeout(load, 45000); }
+  else toast(`GitHub said ${r.status}: ${(await r.text()).slice(0, 200)}`);
+}
+function buy(ticker, side){
+  const note = prompt(`Buy ${$("qty").value} ${side.toUpperCase()} on ${ticker}. Note (why)?`, "");
+  if (note === null) return;
+  dispatch({ command: "buy", ticker, side, contracts: $("qty").value || "1", max_price: $("mx").value || "0.99", note });
+}
+function sell(id){ if (confirm("Sell position " + id + " at the live bid?")) dispatch({ command: "sell", position: id, note: "manual sell" }); }
+function closeAll(){ if (confirm("Sell ALL open positions at the live bid?")) dispatch({ command: "close_all", note: "close all" }); }
+
+load(); setInterval(load, 30000);
+</script>
+</body>
+</html>
