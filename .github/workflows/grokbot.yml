@@ -1,18 +1,19 @@
 name: grokbot
 
-# Grok-controlled Kalshi PAPER trading bot. Code + data live on the `grokbot` branch.
-# - Every 5 min: settles resolved positions, refreshes live prices + scoreboard.
-# - On demand (Run workflow button / API): buy, sell, close_all — fills in ~30-60s.
+# Kalshi PAPER trading bot. Code + data live on the `grokbot` branch.
+# - command=loop (started by schedule or by itself): checks the market every ~60s for ~5.75h,
+#   runs the auto strategy, settles positions, saves results, then restarts itself.
+# - command=buy / sell / close_all: Grok's manual orders, fill in ~30-60s.
 on:
   schedule:
-    - cron: "*/5 * * * *"
+    - cron: "*/30 * * * *"   # fallback: restarts the loop if it ever stops
   workflow_dispatch:
     inputs:
       command:
-        description: "buy | sell | close_all | refresh"
+        description: "loop | buy | sell | close_all | refresh"
         type: choice
-        options: [refresh, buy, sell, close_all]
-        default: refresh
+        options: [loop, refresh, buy, sell, close_all]
+        default: loop
       ticker:
         description: "Kalshi market ticker (buy/sell)"
         required: false
@@ -36,11 +37,16 @@ on:
 
 permissions:
   contents: write
+  actions: write
 
 jobs:
   run:
     runs-on: ubuntu-latest
-    timeout-minutes: 5
+    timeout-minutes: 355
+    # Only one loop at a time; manual orders never wait behind the loop.
+    concurrency:
+      group: ${{ (github.event_name == 'schedule' || inputs.command == 'loop') && 'grokbot-loop' || format('grokbot-cmd-{0}', github.run_id) }}
+      cancel-in-progress: false
     steps:
       - uses: actions/checkout@v4
         with:
@@ -48,8 +54,9 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
-      - name: Run engine and save results
+      - name: Run
         env:
+          MODE: ${{ (github.event_name == 'schedule' || inputs.command == 'loop') && 'loop' || 'once' }}
           CMD: ${{ inputs.command || 'refresh' }}
           TICKER: ${{ inputs.ticker }}
           SIDE: ${{ inputs.side }}
@@ -57,17 +64,39 @@ jobs:
           MAX_PRICE: ${{ inputs.max_price }}
           POSITION: ${{ inputs.position }}
           NOTE: ${{ inputs.note }}
+          GH_TOKEN: ${{ github.token }}
+          REPO: ${{ github.repository }}
         run: |
           git config user.name "grokbot"
           git config user.email "grokbot@users.noreply.github.com"
-          for attempt in 1 2 3 4 5 6; do
-            git fetch -q origin grokbot
-            git reset -q --hard origin/grokbot
-            python grokbot/engine.py
-            git add -A grokbot
-            if git diff --cached --quiet; then echo "nothing to save"; exit 0; fi
-            git commit -q -m "grokbot: ${CMD} [skip ci]"
-            if git push -q origin HEAD:grokbot; then exit 0; fi
-            echo "another run saved first, retrying ($attempt)"; sleep $((attempt * 3))
+
+          save() {  # $1 = force commit even if only prices changed (1/0)
+            for attempt in 1 2 3 4 5 6; do
+              git fetch -q origin grokbot && git reset -q --hard origin/grokbot
+              python grokbot/engine.py || true
+              if [ "$1" != "1" ] && [ -z "$(git status --porcelain grokbot/ledger)" ]; then return 0; fi
+              git add -A grokbot
+              git diff --cached --quiet && return 0
+              git commit -q -m "grokbot: ${CMD} [skip ci]"
+              git push -q origin HEAD:grokbot && return 0
+              echo "another run saved first, retrying ($attempt)"; sleep $((attempt * 2))
+            done
+            return 1
+          }
+
+          if [ "$MODE" = "once" ]; then
+            save 1
+            exit $?
+          fi
+
+          export CMD=refresh
+          end=$(( $(date +%s) + 340 * 60 ))
+          i=0
+          while [ "$(date +%s)" -lt "$end" ]; do
+            i=$((i + 1))
+            # save trades immediately; save price-only refreshes every 5th pass (~5 min)
+            if [ $((i % 5)) -eq 1 ]; then save 1; else save 0; fi
+            sleep 60
           done
-          exit 1
+          echo "loop finished, starting the next one"
+          gh workflow run grokbot.yml -R "$REPO" --ref main -f command=loop
