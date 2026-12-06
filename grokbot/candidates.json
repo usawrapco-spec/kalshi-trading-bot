@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06T07:42:11Z",
+ "updated": "2026-12-06T07:45:15Z",
  "watchlist": {
   "series": [
    "KXBTC15M",
@@ -15,35 +15,35 @@
   {
    "ticker": "KXBTC15M-26DEC060245-45",
    "title": "BTC price up in next 15 mins?",
-   "yes_bid": 0.99,
-   "yes_ask": 0.991,
-   "no_bid": 0.009,
-   "no_ask": 0.01,
-   "volume": 3290729.8,
+   "yes_bid": 0.999,
+   "yes_ask": 1.0,
+   "no_bid": 0.0,
+   "no_ask": 0.001,
+   "volume": 5291386.03,
    "close_time": "2026-12-06T07:45:00Z",
-   "minutes_left": 2.8
+   "minutes_left": -0.3
   },
   {
    "ticker": "KXETH15M-26DEC060245-45",
    "title": "ETH price up in next 15 mins?",
-   "yes_bid": 0.995,
-   "yes_ask": 0.996,
-   "no_bid": 0.004,
-   "no_ask": 0.005,
-   "volume": 143523.87,
+   "yes_bid": 0.999,
+   "yes_ask": 1.0,
+   "no_bid": 0.0,
+   "no_ask": 0.001,
+   "volume": 205372.63,
    "close_time": "2026-12-06T07:45:00Z",
-   "minutes_left": 2.8
+   "minutes_left": -0.3
   },
   {
    "ticker": "KXSOL15M-26DEC060245-45",
    "title": "SOL price up in next 15 mins?",
-   "yes_bid": 0.992,
-   "yes_ask": 0.993,
-   "no_bid": 0.007,
-   "no_ask": 0.008,
-   "volume": 164578.47,
+   "yes_bid": 0.999,
+   "yes_ask": 1.0,
+   "no_bid": 0.0,
+   "no_ask": 0.001,
+   "volume": 227213.58,
    "close_time": "2026-12-06T07:45:00Z",
-   "minutes_left": 2.8
+   "minutes_left": -0.3
   },
   {
    "ticker": "KXXRP15M-26DEC060245-45",
@@ -52,20 +52,20 @@
    "yes_ask": 1.0,
    "no_bid": 0.0,
    "no_ask": 0.001,
-   "volume": 200255.55,
+   "volume": 272528.47,
    "close_time": "2026-12-06T07:45:00Z",
-   "minutes_left": 2.8
+   "minutes_left": -0.3
   },
   {
    "ticker": "KXDOGE15M-26DEC060245-45",
    "title": "DOGE price up in next 15 mins?",
-   "yes_bid": 0.988,
-   "yes_ask": 0.989,
-   "no_bid": 0.011,
-   "no_ask": 0.012,
-   "volume": 56662.82,
+   "yes_bid": 0.999,
+   "yes_ask": 1.0,
+   "no_bid": 0.0,
+   "no_ask": 0.001,
+   "volume": 109361.09,
    "close_time": "2026-12-06T07:45:00Z",
-   "minutes_left": 2.8
+   "minutes_left": -0.3
   }
  ]
 }
