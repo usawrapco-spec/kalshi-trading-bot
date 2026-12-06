@@ -1,15 +1,26 @@
 {
- "updated": "2026-12-06T00:19:01Z",
+ "updated": "2026-12-06T00:20:03Z",
  "bankroll_start": 100.0,
- "cash": 100.0,
- "open_value": 0,
- "equity": 100.0,
+ "cash": 99.78,
+ "open_value": 0.25,
+ "equity": 100.03,
  "realized_pnl": 0.0,
  "trades_closed": 0,
  "wins": 0,
  "losses": 0,
  "win_rate": null,
- "by_source": {},
+ "by_source": {
+  "auto": {
+   "realized_pnl": 0.0,
+   "wins": 0,
+   "losses": 0,
+   "open": 1,
+   "open_value": 0.25,
+   "cost_open": 0.22,
+   "trades": 0,
+   "win_rate": null
+  }
+ },
  "strategy": {
   "enabled": true,
   "label": "Cheap longshot (the old winning config): BTC 15-min, buy $0.03-$0.20, hold to settle",
@@ -22,7 +33,23 @@
   "contracts": 1,
   "max_tranches_per_market_side": 20
  },
- "open_positions": [],
+ "open_positions": [
+  {
+   "id": "auto_KXBTC15M-26DEC051930-30_no_1",
+   "ticker": "KXBTC15M-26DEC051930-30",
+   "title": "BTC price up in next 15 mins?",
+   "side": "no",
+   "contracts": 1,
+   "entry": 0.2,
+   "bid": 0.25,
+   "ask": 0.26,
+   "minutes_left": 9.9,
+   "unrealized": 0.03,
+   "opened": "2026-12-06T00:20:03Z",
+   "note": "auto tranche 1",
+   "source": "auto"
+  }
+ ],
  "closed_positions": [],
  "recent_commands": []
 }
