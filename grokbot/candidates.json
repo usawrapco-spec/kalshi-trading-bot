@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06T16:01:42Z",
+ "updated": "2026-12-06T16:06:47Z",
  "watchlist": {
   "series": [
    "KXBTC15M",
@@ -15,57 +15,57 @@
   {
    "ticker": "KXBTC15M-26DEC061115-15",
    "title": "BTC price up in next 15 mins?",
-   "yes_bid": 0.49,
-   "yes_ask": 0.5,
-   "no_bid": 0.5,
-   "no_ask": 0.51,
-   "volume": 309895.46,
+   "yes_bid": 0.69,
+   "yes_ask": 0.7,
+   "no_bid": 0.3,
+   "no_ask": 0.31,
+   "volume": 1045158.0,
    "close_time": "2026-12-06T16:15:00Z",
-   "minutes_left": 13.3
+   "minutes_left": 8.2
   },
   {
    "ticker": "KXETH15M-26DEC061115-15",
    "title": "ETH price up in next 15 mins?",
-   "yes_bid": 0.62,
-   "yes_ask": 0.63,
-   "no_bid": 0.37,
-   "no_ask": 0.38,
-   "volume": 14913.55,
+   "yes_bid": 0.915,
+   "yes_ask": 0.916,
+   "no_bid": 0.084,
+   "no_ask": 0.085,
+   "volume": 75911.5,
    "close_time": "2026-12-06T16:15:00Z",
-   "minutes_left": 13.3
+   "minutes_left": 8.2
   },
   {
    "ticker": "KXSOL15M-26DEC061115-15",
    "title": "SOL price up in next 15 mins?",
-   "yes_bid": 0.5,
-   "yes_ask": 0.51,
-   "no_bid": 0.49,
-   "no_ask": 0.5,
-   "volume": 4841.13,
+   "yes_bid": 0.71,
+   "yes_ask": 0.72,
+   "no_bid": 0.28,
+   "no_ask": 0.29,
+   "volume": 23265.81,
    "close_time": "2026-12-06T16:15:00Z",
-   "minutes_left": 13.3
+   "minutes_left": 8.2
   },
   {
    "ticker": "KXXRP15M-26DEC061115-15",
    "title": "XRP price up in next 15 mins?",
-   "yes_bid": 0.53,
-   "yes_ask": 0.54,
-   "no_bid": 0.46,
-   "no_ask": 0.47,
-   "volume": 3705.77,
+   "yes_bid": 0.75,
+   "yes_ask": 0.76,
+   "no_bid": 0.24,
+   "no_ask": 0.25,
+   "volume": 41253.96,
    "close_time": "2026-12-06T16:15:00Z",
-   "minutes_left": 13.3
+   "minutes_left": 8.2
   },
   {
    "ticker": "KXDOGE15M-26DEC061115-15",
    "title": "DOGE price up in next 15 mins?",
-   "yes_bid": 0.6,
-   "yes_ask": 0.61,
-   "no_bid": 0.39,
-   "no_ask": 0.4,
-   "volume": 2883.89,
+   "yes_bid": 0.86,
+   "yes_ask": 0.87,
+   "no_bid": 0.13,
+   "no_ask": 0.14,
+   "volume": 12240.41,
    "close_time": "2026-12-06T16:15:00Z",
-   "minutes_left": 13.3
+   "minutes_left": 8.2
   }
  ]
 }
