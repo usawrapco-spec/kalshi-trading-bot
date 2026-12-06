@@ -37,3 +37,9 @@ Over ~100k past bot trades in these markets, mechanical rules (cheap longshots, 
 trailing exits, market-making) all lost money after fees. Kalshi prices are usually right.
 The only way to win is to know something the price doesn't. Use the notes field to record
 your reasoning so wins and losses can be traced back to what worked.
+
+## Auto strategy (runs alongside you)
+`grokbot/strategy.json` runs the old cheap-longshot strategy on its own (BTC 15-min, buys $0.03–$0.20,
+holds to settlement). The scoreboard splits **AUTO** vs **GROK** results so you can see who's better.
+Edit `strategy.json` on the `grokbot` branch to change it (`"enabled": false` turns it off).
+The bot checks the market about every 60 seconds.

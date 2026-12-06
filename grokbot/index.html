@@ -34,7 +34,7 @@
 <body>
 <div class="wrap">
   <header>
-    <h1>🤖 Grokbot <span class="mut">Kalshi · paper money · Grok-controlled · no rules</span></h1>
+    <h1>🤖 Grokbot <span class="mut">Kalshi · paper money · auto strategy + Grok</span></h1>
     <span class="mut" id="upd">loading…</span>
   </header>
 
@@ -46,6 +46,10 @@
     <div class="card"><div class="l">Closed trades</div><div class="v" id="nt">—</div></div>
     <div class="card"><div class="l">Win rate</div><div class="v" id="wr">—</div></div>
   </div>
+
+  <h2>Auto vs Grok</h2>
+  <div class="mut" id="strat" style="margin-bottom:6px"></div>
+  <div class="scroll"><table id="who"></table></div>
 
   <details>
     <summary>Trading controls (optional — paste a GitHub token to buy/sell from this screen)</summary>
@@ -105,20 +109,28 @@ function render() {
   $("cash").textContent = usd(s.cash); $("ov").textContent = usd(s.open_value);
   $("nt").textContent = s.trades_closed; $("wr").textContent = s.win_rate == null ? "—" : s.win_rate + "%";
 
-  $("open").innerHTML = "<tr><th>ID</th><th>Market</th><th>Side</th><th>Qty</th><th>Entry</th><th>Bid now</th><th>Unrealized</th><th>Min left</th><th>Note</th><th></th></tr>" +
-    (s.open_positions.length ? s.open_positions.map(p => `<tr><td>${esc(p.id)}</td><td>${esc(p.ticker)}<div class="mut">${esc(p.title)}</div></td>
+  $("open").innerHTML = "<tr><th>Who</th><th>ID</th><th>Market</th><th>Side</th><th>Qty</th><th>Entry</th><th>Bid now</th><th>Unrealized</th><th>Min left</th><th>Note</th><th></th></tr>" +
+    (s.open_positions.length ? s.open_positions.map(p => `<tr><td>${esc((p.source || "grok").toUpperCase())}</td><td>${esc(p.id)}</td><td>${esc(p.ticker)}<div class="mut">${esc(p.title)}</div></td>
       <td>${esc(p.side.toUpperCase())}</td><td>${p.contracts}</td><td>${px(p.entry)}</td><td>${px(p.bid)}</td>
       <td class="${cls(p.unrealized)}">${usd(p.unrealized, true)}</td><td>${p.minutes_left ?? ""}</td><td>${esc(p.note)}</td>
-      <td><button onclick="sell('${sid(p.id)}')">Sell</button></td></tr>`).join("") : `<tr><td colspan="10" class="mut">No open positions</td></tr>`);
+      <td><button onclick="sell('${sid(p.id)}')">Sell</button></td></tr>`).join("") : `<tr><td colspan="11" class="mut">No open positions</td></tr>`);
 
-  $("closed").innerHTML = "<tr><th>Closed</th><th>Market</th><th>Side</th><th>Qty</th><th>Entry</th><th>Exit</th><th>How</th><th>P&L</th><th>Note</th></tr>" +
-    (s.closed_positions.length ? s.closed_positions.map(p => `<tr><td>${esc(new Date(p.closed).toLocaleString())}</td><td>${esc(p.ticker)}</td>
+  $("closed").innerHTML = "<tr><th>Who</th><th>Closed</th><th>Market</th><th>Side</th><th>Qty</th><th>Entry</th><th>Exit</th><th>How</th><th>P&L</th><th>Note</th></tr>" +
+    (s.closed_positions.length ? s.closed_positions.map(p => `<tr><td>${esc((p.source || "grok").toUpperCase())}</td><td>${esc(new Date(p.closed).toLocaleString())}</td><td>${esc(p.ticker)}</td>
       <td>${esc(p.side.toUpperCase())}</td><td>${p.contracts}</td><td>${px(p.entry)}</td><td>${px(p.exit)}</td><td>${esc(p.reason)}</td>
-      <td class="${cls(p.pnl)}">${usd(p.pnl, true)}</td><td>${esc(p.note)}</td></tr>`).join("") : `<tr><td colspan="9" class="mut">No closed trades yet</td></tr>`);
+      <td class="${cls(p.pnl)}">${usd(p.pnl, true)}</td><td>${esc(p.note)}</td></tr>`).join("") : `<tr><td colspan="10" class="mut">No closed trades yet</td></tr>`);
 
   $("cmds").innerHTML = "<tr><th>Time</th><th>Command</th><th>Result</th></tr>" +
     (s.recent_commands.length ? s.recent_commands.map(c => `<tr><td>${esc(new Date(c.ts).toLocaleString())}</td><td>${esc(c.cmd)}</td>
       <td class="${c.ok ? "" : "r"}">${c.ok ? "✅" : "❌"} ${esc(c.result)}</td></tr>`).join("") : `<tr><td colspan="3" class="mut">No commands yet</td></tr>`);
+  const st = s.strategy || {};
+  $("strat").textContent = "Auto strategy: " + (st.enabled ? "ON" : "OFF") + (st.label ? " — " + st.label : "");
+  const src = s.by_source || {};
+  const names = Object.keys(src).sort();
+  $("who").innerHTML = "<tr><th>Who</th><th>Closed trades</th><th>Win rate</th><th>Realized P&L</th><th>Open</th><th>Open value</th></tr>" +
+    (names.length ? names.map(k => { const v = src[k]; return `<tr><td><b>${esc(k.toUpperCase())}</b></td><td>${v.trades}</td>
+      <td>${v.win_rate == null ? "—" : v.win_rate + "%"}</td><td class="${cls(v.realized_pnl)}">${usd(v.realized_pnl, true)}</td>
+      <td>${v.open}</td><td>${usd(v.open_value)}</td></tr>`; }).join("") : `<tr><td colspan="6" class="mut">No trades yet</td></tr>`);
   renderCands();
 }
 

@@ -1,0 +1,10 @@
+{
+ "enabled": true,
+ "label": "Cheap longshot (the old winning config): BTC 15-min, buy $0.03-$0.20, hold to settle",
+ "series": ["KXBTC15M"],
+ "min_price": 0.03,
+ "max_price": 0.20,
+ "min_minutes_left": 2,
+ "contracts": 1,
+ "max_tranches_per_market_side": 20
+}

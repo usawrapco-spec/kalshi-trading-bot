@@ -1,7 +1,8 @@
 #!/usr/bin/env python3
 """Grokbot — wide-open Kalshi PAPER trading engine, controlled by Grok.
 
-No rules, no auto-trading. Grok sends commands; this engine executes them against
+Grok can trade manually; an optional auto strategy (strategy.json) also trades on its own.
+Grok sends commands; this engine executes them against
 LIVE Kalshi prices (public API, no key, no real money) and keeps score.
 
 Commands (env CMD): refresh | buy | sell | close_all
@@ -127,7 +128,8 @@ def do_buy():
     f = fee(ask, CONTRACTS)
     write_event(f"open_{RUN_ID}", {"type": "open", "id": RUN_ID, "ts": iso(now()), "ticker": TICKER,
                                    "title": m.get("title", ""), "side": SIDE, "contracts": CONTRACTS,
-                                   "price": ask, "fee": f, "close_time": m.get("close_time"), "note": NOTE})
+                                   "price": ask, "fee": f, "close_time": m.get("close_time"), "note": NOTE,
+                                   "source": "grok"})
     log_cmd(f"bought {CONTRACTS} {SIDE.upper()} {TICKER} @ ${ask:.2f} (fee ${f:.2f}) -> position {RUN_ID}", True)
 
 def sell_position(pos, reason):
@@ -157,6 +159,55 @@ def do_sell(all_positions=False):
         return log_cmd("no matching open positions", False)
     results = [sell_position(p, "close_all" if all_positions else "sell") for p in live]
     log_cmd(" | ".join(results), True)
+
+
+# ── auto strategy (settings in strategy.json) ───────────────────────────────
+def load_strategy():
+    try:
+        with open(os.path.join(ROOT, "strategy.json")) as fh:
+            return json.load(fh)
+    except Exception:
+        return {"enabled": False}
+
+def run_auto():
+    st = load_strategy()
+    if not st.get("enabled"):
+        return
+    lo, hi = float(st.get("min_price", 0.03)), float(st.get("max_price", 0.20))
+    min_left = float(st.get("min_minutes_left", 2))
+    qty = max(1, int(st.get("contracts", 1)))
+    cap = int(st.get("max_tranches_per_market_side", 20))
+    opens, _, _ = book()
+    counts = {}
+    for p in opens.values():
+        if p.get("source") == "auto":
+            k = (p["ticker"], p["side"])
+            counts[k] = counts.get(k, 0) + 1
+    for series in st.get("series", ["KXBTC15M"]):
+        try:
+            ms = get(f"/markets?series_ticker={urllib.parse.quote(series)}&status=open&limit=200").get("markets", [])
+        except Exception:
+            continue
+        for m in ms:
+            ml = minutes_left(m)
+            if ml is None or ml < min_left or resolved(m):
+                continue
+            for side in ("yes", "no"):
+                ask = num(m, f"{side}_ask_dollars")
+                if not lo <= ask <= hi:
+                    continue
+                k = (m["ticker"], side)
+                n = counts.get(k, 0)
+                if n >= cap:
+                    continue
+                pid = f"auto_{m['ticker']}_{side}_{n + 1}"
+                f = fee(ask, qty)
+                if write_event(f"open_{pid}", {"type": "open", "id": pid, "ts": iso(now()), "ticker": m["ticker"],
+                                               "title": m.get("title", ""), "side": side, "contracts": qty,
+                                               "price": ask, "fee": f, "close_time": m.get("close_time"),
+                                               "note": f"auto tranche {n + 1}", "source": "auto"}):
+                    counts[k] = n + 1
+                    print(f"AUTO: bought {qty} {side.upper()} {m['ticker']} @ ${ask:.2f} (tranche {n + 1})")
 
 # ── every run ───────────────────────────────────────────────────────────────
 def settle_and_mark():
@@ -214,6 +265,9 @@ def build_candidates():
 def build_state(marks):
     opens, closes, cmds = book()
     cash, realized, wins, losses = BANKROLL, 0.0, 0, 0
+    by_src = {}
+    def src_row(src):
+        return by_src.setdefault(src, {"realized_pnl": 0.0, "wins": 0, "losses": 0, "open": 0, "open_value": 0.0, "cost_open": 0.0})
     open_rows, closed_rows = [], []
     for pid, p in sorted(opens.items(), key=lambda kv: kv[1]["ts"]):
         cost = p["price"] * p["contracts"] + p["fee"]
@@ -226,16 +280,26 @@ def build_state(marks):
             realized += pnl
             wins += pnl > 0
             losses += pnl <= 0
+            sr = src_row(p.get("source", "grok"))
+            sr["realized_pnl"] = round(sr["realized_pnl"] + pnl, 2)
+            sr["wins"] += pnl > 0
+            sr["losses"] += pnl <= 0
             closed_rows.append({"id": pid, "ticker": p["ticker"], "side": p["side"], "contracts": p["contracts"],
                                 "entry": p["price"], "exit": c["price"], "reason": c["reason"], "pnl": pnl,
-                                "opened": p["ts"], "closed": c["ts"], "note": p.get("note", "")})
+                                "opened": p["ts"], "closed": c["ts"], "note": p.get("note", ""),
+                                "source": p.get("source", "grok")})
         else:
             mk = marks.get(pid, {})
             value = mk.get("bid", 0) * p["contracts"]
             open_rows.append({"id": pid, "ticker": p["ticker"], "title": p.get("title", ""), "side": p["side"],
                               "contracts": p["contracts"], "entry": p["price"], "bid": mk.get("bid"),
                               "ask": mk.get("ask"), "minutes_left": mk.get("minutes_left"),
-                              "unrealized": round(value - cost, 2), "opened": p["ts"], "note": p.get("note", "")})
+                              "unrealized": round(value - cost, 2), "opened": p["ts"], "note": p.get("note", ""),
+                              "source": p.get("source", "grok")})
+            sr = src_row(p.get("source", "grok"))
+            sr["open"] += 1
+            sr["open_value"] = round(sr["open_value"] + value, 2)
+            sr["cost_open"] = round(sr["cost_open"] + cost, 2)
     open_value = sum((r["bid"] or 0) * r["contracts"] for r in open_rows)
     closed_rows.sort(key=lambda r: r["closed"], reverse=True)
     n = wins + losses
@@ -243,6 +307,10 @@ def build_state(marks):
             "open_value": round(open_value, 2), "equity": round(cash + open_value, 2),
             "realized_pnl": round(realized, 2), "trades_closed": n, "wins": wins, "losses": losses,
             "win_rate": round(wins / n * 100, 1) if n else None,
+            "by_source": {k: dict(v, trades=v["wins"] + v["losses"],
+                                  win_rate=round(v["wins"] / (v["wins"] + v["losses"]) * 100, 1) if v["wins"] + v["losses"] else None)
+                          for k, v in by_src.items()},
+            "strategy": load_strategy(),
             "open_positions": open_rows, "closed_positions": closed_rows[:200],
             "recent_commands": sorted(cmds, key=lambda c: c["ts"], reverse=True)[:25]}
 
@@ -253,6 +321,10 @@ def scoreboard(st):
          "|---|---|---|---|---|---|",
          f"| **${st['equity']:.2f}** | ${st['cash']:.2f} | ${st['open_value']:.2f} | ${st['realized_pnl']:+.2f} | "
          f"{st['trades_closed']} | {'' if st['win_rate'] is None else str(st['win_rate']) + '%'} |", "",
+         "| Who | Closed trades | Win rate | Realized P&L | Open | Open value |", "|---|---|---|---|---|---|"] + [
+         f"| {k.upper()} | {v['trades']} | {'' if v['win_rate'] is None else str(v['win_rate']) + '%'} | ${v['realized_pnl']:+.2f} | "
+         f"{v['open']} | ${v['open_value']:.2f} |" for k, v in sorted(st.get('by_source', {}).items())] + ["",
+         f"_Auto strategy: {'ON' if st.get('strategy', {}).get('enabled') else 'OFF'} — {st.get('strategy', {}).get('label', '')}_", "",
          f"## Open positions ({len(st['open_positions'])})", "",
          "| ID | Ticker | Side | Qty | Entry | Bid now | Unrealized | Min left | Note |", "|---|---|---|---|---|---|---|---|---|"]
     for r in st["open_positions"]:
@@ -285,6 +357,10 @@ def main():
             log_cmd(f"unknown command '{CMD}' (use buy, sell, close_all, refresh)", False)
     except Exception as e:
         log_cmd(f"error: {e}", False)
+    try:
+        run_auto()
+    except Exception as e:
+        print(f"auto strategy error: {e}")
     marks = settle_and_mark()
     state = build_state(marks)
     write_json("state.json", state)
