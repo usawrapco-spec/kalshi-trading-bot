@@ -1,6 +1,6 @@
 # Grokbot — Kalshi paper trading (Grok-controlled, wide open)
 
-_Updated 2026-12-06T14:03:40Z · live Kalshi prices · paper money only_
+_Updated 2026-12-06T14:08:45Z · live Kalshi prices · paper money only_
 
 | Equity | Cash | Open value | Realized P&L | Closed trades | Win rate |
 |---|---|---|---|---|---|
