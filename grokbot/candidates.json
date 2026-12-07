@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T07:07:06Z",
+ "updated": "2026-12-07T07:08:08Z",
  "watchlist": {
   "series": [
    "KXBTC15M",
@@ -15,24 +15,24 @@
   {
    "ticker": "KXBTC15M-26DEC070215-15",
    "title": "BTC price up in next 15 mins?",
-   "yes_bid": 0.928,
-   "yes_ask": 0.929,
-   "no_bid": 0.071,
-   "no_ask": 0.072,
-   "volume": 1816592.15,
+   "yes_bid": 0.936,
+   "yes_ask": 0.937,
+   "no_bid": 0.063,
+   "no_ask": 0.064,
+   "volume": 2100218.69,
    "close_time": "2026-12-07T07:15:00Z",
-   "minutes_left": 7.9
+   "minutes_left": 6.9
   },
   {
    "ticker": "KXETH15M-26DEC070215-15",
    "title": "ETH price up in next 15 mins?",
-   "yes_bid": 0.971,
-   "yes_ask": 0.972,
-   "no_bid": 0.028,
-   "no_ask": 0.029,
-   "volume": 87013.76,
+   "yes_bid": 0.968,
+   "yes_ask": 0.969,
+   "no_bid": 0.031,
+   "no_ask": 0.032,
+   "volume": 94594.39,
    "close_time": "2026-12-07T07:15:00Z",
-   "minutes_left": 7.9
+   "minutes_left": 6.9
   },
   {
    "ticker": "KXSOL15M-26DEC070215-15",
@@ -41,31 +41,31 @@
    "yes_ask": 0.987,
    "no_bid": 0.013,
    "no_ask": 0.014,
-   "volume": 51477.93,
+   "volume": 59864.62,
    "close_time": "2026-12-07T07:15:00Z",
-   "minutes_left": 7.9
+   "minutes_left": 6.9
   },
   {
    "ticker": "KXXRP15M-26DEC070215-15",
    "title": "XRP price up in next 15 mins?",
-   "yes_bid": 0.974,
-   "yes_ask": 0.975,
-   "no_bid": 0.025,
-   "no_ask": 0.026,
-   "volume": 28326.9,
+   "yes_bid": 0.988,
+   "yes_ask": 0.989,
+   "no_bid": 0.011,
+   "no_ask": 0.012,
+   "volume": 33384.81,
    "close_time": "2026-12-07T07:15:00Z",
-   "minutes_left": 7.9
+   "minutes_left": 6.9
   },
   {
    "ticker": "KXDOGE15M-26DEC070215-15",
    "title": "DOGE price up in next 15 mins?",
-   "yes_bid": 0.952,
-   "yes_ask": 0.953,
-   "no_bid": 0.047,
-   "no_ask": 0.048,
-   "volume": 17668.88,
+   "yes_bid": 0.957,
+   "yes_ask": 0.958,
+   "no_bid": 0.042,
+   "no_ask": 0.043,
+   "volume": 25241.12,
    "close_time": "2026-12-07T07:15:00Z",
-   "minutes_left": 7.9
+   "minutes_left": 6.9
   }
  ]
 }
