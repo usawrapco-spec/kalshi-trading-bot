@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T02:03:13Z",
+ "updated": "2026-12-07T02:04:16Z",
  "watchlist": {
   "series": [
    "KXBTC15M",
@@ -15,24 +15,24 @@
   {
    "ticker": "KXBTC15M-26DEC062115-15",
    "title": "BTC price up in next 15 mins?",
-   "yes_bid": 0.88,
-   "yes_ask": 0.89,
-   "no_bid": 0.11,
-   "no_ask": 0.12,
-   "volume": 1495941.92,
+   "yes_bid": 0.87,
+   "yes_ask": 0.88,
+   "no_bid": 0.12,
+   "no_ask": 0.13,
+   "volume": 1842257.4,
    "close_time": "2026-12-07T02:15:00Z",
-   "minutes_left": 11.8
+   "minutes_left": 10.7
   },
   {
    "ticker": "KXETH15M-26DEC062115-15",
    "title": "ETH price up in next 15 mins?",
-   "yes_bid": 0.913,
-   "yes_ask": 0.915,
-   "no_bid": 0.085,
-   "no_ask": 0.087,
-   "volume": 78279.66,
+   "yes_bid": 0.83,
+   "yes_ask": 0.85,
+   "no_bid": 0.15,
+   "no_ask": 0.17,
+   "volume": 103241.32,
    "close_time": "2026-12-07T02:15:00Z",
-   "minutes_left": 11.8
+   "minutes_left": 10.7
   },
   {
    "ticker": "KXSOL15M-26DEC062115-15",
@@ -41,31 +41,31 @@
    "yes_ask": 0.86,
    "no_bid": 0.14,
    "no_ask": 0.15,
-   "volume": 37878.08,
+   "volume": 43196.81,
    "close_time": "2026-12-07T02:15:00Z",
-   "minutes_left": 11.8
+   "minutes_left": 10.7
   },
   {
    "ticker": "KXXRP15M-26DEC062115-15",
    "title": "XRP price up in next 15 mins?",
-   "yes_bid": 0.935,
-   "yes_ask": 0.936,
-   "no_bid": 0.064,
-   "no_ask": 0.065,
-   "volume": 37102.8,
+   "yes_bid": 0.89,
+   "yes_ask": 0.9,
+   "no_bid": 0.1,
+   "no_ask": 0.11,
+   "volume": 43778.59,
    "close_time": "2026-12-07T02:15:00Z",
-   "minutes_left": 11.8
+   "minutes_left": 10.7
   },
   {
    "ticker": "KXDOGE15M-26DEC062115-15",
    "title": "DOGE price up in next 15 mins?",
-   "yes_bid": 0.959,
-   "yes_ask": 0.96,
-   "no_bid": 0.04,
-   "no_ask": 0.041,
-   "volume": 29281.59,
+   "yes_bid": 0.945,
+   "yes_ask": 0.946,
+   "no_bid": 0.054,
+   "no_ask": 0.055,
+   "volume": 35205.44,
    "close_time": "2026-12-07T02:15:00Z",
-   "minutes_left": 11.8
+   "minutes_left": 10.7
   }
  ]
 }
