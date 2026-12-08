@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T10:55:24Z",
+ "updated": "2026-12-08T10:56:26Z",
  "watchlist": {
   "series": [
    "KXBTC15M",
@@ -15,35 +15,35 @@
   {
    "ticker": "KXBTC15M-26DEC080600-00",
    "title": "BTC price up in next 15 mins?",
-   "yes_bid": 0.967,
-   "yes_ask": 0.968,
-   "no_bid": 0.032,
-   "no_ask": 0.033,
-   "volume": 1334735.4,
+   "yes_bid": 0.963,
+   "yes_ask": 0.964,
+   "no_bid": 0.036,
+   "no_ask": 0.037,
+   "volume": 1422666.49,
    "close_time": "2026-12-08T11:00:00Z",
-   "minutes_left": 4.6
+   "minutes_left": 3.6
   },
   {
    "ticker": "KXETH15M-26DEC080600-00",
    "title": "ETH price up in next 15 mins?",
-   "yes_bid": 0.997,
-   "yes_ask": 0.998,
-   "no_bid": 0.002,
-   "no_ask": 0.003,
-   "volume": 63929.28,
+   "yes_bid": 0.998,
+   "yes_ask": 0.999,
+   "no_bid": 0.001,
+   "no_ask": 0.002,
+   "volume": 65911.22,
    "close_time": "2026-12-08T11:00:00Z",
-   "minutes_left": 4.6
+   "minutes_left": 3.6
   },
   {
    "ticker": "KXSOL15M-26DEC080600-00",
    "title": "SOL price up in next 15 mins?",
-   "yes_bid": 0.991,
-   "yes_ask": 0.992,
-   "no_bid": 0.008,
-   "no_ask": 0.009,
-   "volume": 36068.61,
+   "yes_bid": 0.998,
+   "yes_ask": 0.999,
+   "no_bid": 0.001,
+   "no_ask": 0.002,
+   "volume": 43661.95,
    "close_time": "2026-12-08T11:00:00Z",
-   "minutes_left": 4.6
+   "minutes_left": 3.6
   },
   {
    "ticker": "KXXRP15M-26DEC080600-00",
@@ -52,20 +52,20 @@
    "yes_ask": 0.999,
    "no_bid": 0.001,
    "no_ask": 0.002,
-   "volume": 44965.72,
+   "volume": 49629.7,
    "close_time": "2026-12-08T11:00:00Z",
-   "minutes_left": 4.6
+   "minutes_left": 3.6
   },
   {
    "ticker": "KXDOGE15M-26DEC080600-00",
    "title": "DOGE price up in next 15 mins?",
-   "yes_bid": 0.978,
-   "yes_ask": 0.979,
-   "no_bid": 0.021,
-   "no_ask": 0.022,
-   "volume": 16067.1,
+   "yes_bid": 0.993,
+   "yes_ask": 0.994,
+   "no_bid": 0.006,
+   "no_ask": 0.007,
+   "volume": 19129.73,
    "close_time": "2026-12-08T11:00:00Z",
-   "minutes_left": 4.6
+   "minutes_left": 3.6
   }
  ]
 }
