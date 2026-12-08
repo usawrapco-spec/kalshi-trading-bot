@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T07:12:31Z",
+ "updated": "2026-12-08T07:14:35Z",
  "watchlist": {
   "series": [
    "KXBTC15M",
@@ -15,24 +15,24 @@
   {
    "ticker": "KXBTC15M-26DEC080215-15",
    "title": "BTC price up in next 15 mins?",
-   "yes_bid": 0.05,
-   "yes_ask": 0.051,
-   "no_bid": 0.949,
-   "no_ask": 0.95,
-   "volume": 3890607.95,
+   "yes_bid": 0.002,
+   "yes_ask": 0.003,
+   "no_bid": 0.997,
+   "no_ask": 0.998,
+   "volume": 5121554.34,
    "close_time": "2026-12-08T07:15:00Z",
-   "minutes_left": 2.5
+   "minutes_left": 0.4
   },
   {
    "ticker": "KXETH15M-26DEC080215-15",
    "title": "ETH price up in next 15 mins?",
-   "yes_bid": 0.001,
-   "yes_ask": 0.002,
-   "no_bid": 0.998,
-   "no_ask": 0.999,
-   "volume": 226487.22,
+   "yes_bid": 0.0,
+   "yes_ask": 0.001,
+   "no_bid": 0.999,
+   "no_ask": 1.0,
+   "volume": 278361.48,
    "close_time": "2026-12-08T07:15:00Z",
-   "minutes_left": 2.5
+   "minutes_left": 0.4
   },
   {
    "ticker": "KXSOL15M-26DEC080215-15",
@@ -41,31 +41,31 @@
    "yes_ask": 0.001,
    "no_bid": 0.999,
    "no_ask": 1.0,
-   "volume": 106312.07,
+   "volume": 133978.82,
    "close_time": "2026-12-08T07:15:00Z",
-   "minutes_left": 2.5
+   "minutes_left": 0.4
   },
   {
    "ticker": "KXXRP15M-26DEC080215-15",
    "title": "XRP price up in next 15 mins?",
-   "yes_bid": 0.007,
-   "yes_ask": 0.008,
-   "no_bid": 0.992,
-   "no_ask": 0.993,
-   "volume": 95787.15,
+   "yes_bid": 0.0,
+   "yes_ask": 0.001,
+   "no_bid": 0.999,
+   "no_ask": 1.0,
+   "volume": 140689.66,
    "close_time": "2026-12-08T07:15:00Z",
-   "minutes_left": 2.5
+   "minutes_left": 0.4
   },
   {
    "ticker": "KXDOGE15M-26DEC080215-15",
    "title": "DOGE price up in next 15 mins?",
-   "yes_bid": 0.23,
-   "yes_ask": 0.24,
-   "no_bid": 0.76,
-   "no_ask": 0.77,
-   "volume": 44667.16,
+   "yes_bid": 0.52,
+   "yes_ask": 0.54,
+   "no_bid": 0.46,
+   "no_ask": 0.48,
+   "volume": 130176.08,
    "close_time": "2026-12-08T07:15:00Z",
-   "minutes_left": 2.5
+   "minutes_left": 0.4
   }
  ]
 }
