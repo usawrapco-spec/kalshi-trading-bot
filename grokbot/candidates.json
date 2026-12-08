@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T23:48:07Z",
+ "updated": "2026-12-08T23:49:09Z",
  "watchlist": {
   "series": [
    "KXBTC15M",
@@ -15,35 +15,35 @@
   {
    "ticker": "KXBTC15M-26DEC081900-00",
    "title": "BTC price up in next 15 mins?",
-   "yes_bid": 0.11,
-   "yes_ask": 0.12,
-   "no_bid": 0.88,
-   "no_ask": 0.89,
-   "volume": 965829.2,
+   "yes_bid": 0.07,
+   "yes_ask": 0.071,
+   "no_bid": 0.929,
+   "no_ask": 0.93,
+   "volume": 1282062.51,
    "close_time": "2026-12-09T00:00:00Z",
-   "minutes_left": 11.9
+   "minutes_left": 10.8
   },
   {
    "ticker": "KXETH15M-26DEC081900-00",
    "title": "ETH price up in next 15 mins?",
-   "yes_bid": 0.081,
-   "yes_ask": 0.082,
-   "no_bid": 0.918,
-   "no_ask": 0.919,
-   "volume": 34258.58,
+   "yes_bid": 0.049,
+   "yes_ask": 0.05,
+   "no_bid": 0.95,
+   "no_ask": 0.951,
+   "volume": 48417.12,
    "close_time": "2026-12-09T00:00:00Z",
-   "minutes_left": 11.9
+   "minutes_left": 10.8
   },
   {
    "ticker": "KXSOL15M-26DEC081900-00",
    "title": "SOL price up in next 15 mins?",
-   "yes_bid": 0.04,
-   "yes_ask": 0.041,
-   "no_bid": 0.959,
-   "no_ask": 0.96,
-   "volume": 34642.74,
+   "yes_bid": 0.03,
+   "yes_ask": 0.031,
+   "no_bid": 0.969,
+   "no_ask": 0.97,
+   "volume": 49411.79,
    "close_time": "2026-12-09T00:00:00Z",
-   "minutes_left": 11.9
+   "minutes_left": 10.8
   },
   {
    "ticker": "KXXRP15M-26DEC081900-00",
@@ -52,20 +52,20 @@
    "yes_ask": 0.13,
    "no_bid": 0.87,
    "no_ask": 0.88,
-   "volume": 36460.09,
+   "volume": 40344.74,
    "close_time": "2026-12-09T00:00:00Z",
-   "minutes_left": 11.9
+   "minutes_left": 10.8
   },
   {
    "ticker": "KXDOGE15M-26DEC081900-00",
    "title": "DOGE price up in next 15 mins?",
-   "yes_bid": 0.091,
-   "yes_ask": 0.096,
-   "no_bid": 0.904,
-   "no_ask": 0.909,
-   "volume": 24563.19,
+   "yes_bid": 0.064,
+   "yes_ask": 0.068,
+   "no_bid": 0.932,
+   "no_ask": 0.936,
+   "volume": 31554.54,
    "close_time": "2026-12-09T00:00:00Z",
-   "minutes_left": 11.9
+   "minutes_left": 10.8
   }
  ]
 }
