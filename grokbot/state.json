@@ -1,24 +1,24 @@
 {
- "updated": "2026-12-08T19:25:34Z",
+ "updated": "2026-12-08T19:30:40Z",
  "bankroll_start": 100.0,
- "cash": 92.84,
- "open_value": 1.44,
- "equity": 94.28,
- "realized_pnl": -6.73,
- "trades_closed": 784,
- "wins": 94,
+ "cash": 94.84,
+ "open_value": 0,
+ "equity": 94.84,
+ "realized_pnl": -5.14,
+ "trades_closed": 786,
+ "wins": 96,
  "losses": 690,
- "win_rate": 12.0,
+ "win_rate": 12.2,
  "by_source": {
   "auto": {
-   "realized_pnl": -6.73,
-   "wins": 94,
+   "realized_pnl": -5.14,
+   "wins": 96,
    "losses": 690,
-   "open": 2,
-   "open_value": 1.44,
-   "cost_open": 0.41,
-   "trades": 784,
-   "win_rate": 12.0
+   "open": 0,
+   "open_value": 0.0,
+   "cost_open": 0.0,
+   "trades": 786,
+   "win_rate": 12.2
   }
  },
  "strategy": {
@@ -33,39 +33,36 @@
   "contracts": 1,
   "max_tranches_per_market_side": 20
  },
- "open_positions": [
+ "open_positions": [],
+ "closed_positions": [
   {
    "id": "auto_KXBTC15M-26DEC081430-30_no_1",
    "ticker": "KXBTC15M-26DEC081430-30",
-   "title": "BTC price up in next 15 mins?",
    "side": "no",
    "contracts": 1,
    "entry": 0.18,
-   "bid": 0.72,
-   "ask": 0.73,
-   "minutes_left": 4.4,
-   "unrealized": 0.52,
+   "exit": 1.0,
+   "reason": "settled no",
+   "pnl": 0.8,
    "opened": "2026-12-08T19:19:25Z",
+   "closed": "2026-12-08T19:30:00Z",
    "note": "auto tranche 1",
    "source": "auto"
   },
   {
    "id": "auto_KXBTC15M-26DEC081430-30_no_2",
    "ticker": "KXBTC15M-26DEC081430-30",
-   "title": "BTC price up in next 15 mins?",
    "side": "no",
    "contracts": 1,
    "entry": 0.19,
-   "bid": 0.72,
-   "ask": 0.73,
-   "minutes_left": 4.4,
-   "unrealized": 0.51,
+   "exit": 1.0,
+   "reason": "settled no",
+   "pnl": 0.79,
    "opened": "2026-12-08T19:21:29Z",
+   "closed": "2026-12-08T19:30:00Z",
    "note": "auto tranche 2",
    "source": "auto"
-  }
- ],
- "closed_positions": [
+  },
   {
    "id": "auto_KXBTC15M-26DEC081345-45_no_1",
    "ticker": "KXBTC15M-26DEC081345-45",
@@ -2836,34 +2833,6 @@
    "opened": "2026-12-07T23:36:32Z",
    "closed": "2026-12-07T23:45:00Z",
    "note": "auto tranche 2",
-   "source": "auto"
-  },
-  {
-   "id": "auto_KXBTC15M-26DEC071845-45_yes_3",
-   "ticker": "KXBTC15M-26DEC071845-45",
-   "side": "yes",
-   "contracts": 1,
-   "entry": 0.065,
-   "exit": 0.0,
-   "reason": "settled no",
-   "pnl": -0.07,
-   "opened": "2026-12-07T23:37:34Z",
-   "closed": "2026-12-07T23:45:00Z",
-   "note": "auto tranche 3",
-   "source": "auto"
-  },
-  {
-   "id": "auto_KXBTC15M-26DEC071845-45_yes_4",
-   "ticker": "KXBTC15M-26DEC071845-45",
-   "side": "yes",
-   "contracts": 1,
-   "entry": 0.07,
-   "exit": 0.0,
-   "reason": "settled no",
-   "pnl": -0.08,
-   "opened": "2026-12-07T23:38:36Z",
-   "closed": "2026-12-07T23:45:00Z",
-   "note": "auto tranche 4",
    "source": "auto"
   }
  ],
