@@ -1,0 +1,14 @@
+{
+ "close_time": "2026-12-09T23:15:00Z",
+ "contracts": 1,
+ "fee": 0.01,
+ "id": "auto_KXBTC15M-26DEC091815-15_yes_1",
+ "note": "auto tranche 1",
+ "price": 0.14,
+ "side": "yes",
+ "source": "auto",
+ "ticker": "KXBTC15M-26DEC091815-15",
+ "title": "BTC price up in next 15 mins?",
+ "ts": "2026-12-09T23:10:57Z",
+ "type": "open"
+}
