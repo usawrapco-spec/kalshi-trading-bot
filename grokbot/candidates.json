@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T19:39:36Z",
+ "updated": "2026-12-09T19:40:40Z",
  "watchlist": {
   "series": [
    "KXBTC15M",
@@ -15,13 +15,13 @@
   {
    "ticker": "KXBTC15M-26DEC091445-45",
    "title": "BTC price up in next 15 mins?",
-   "yes_bid": 0.88,
-   "yes_ask": 0.89,
-   "no_bid": 0.11,
-   "no_ask": 0.12,
-   "volume": 2743655.0,
+   "yes_bid": 0.89,
+   "yes_ask": 0.9,
+   "no_bid": 0.1,
+   "no_ask": 0.11,
+   "volume": 3364396.84,
    "close_time": "2026-12-09T19:45:00Z",
-   "minutes_left": 5.4
+   "minutes_left": 4.3
   },
   {
    "ticker": "KXETH15M-26DEC091445-45",
@@ -30,42 +30,42 @@
    "yes_ask": 0.984,
    "no_bid": 0.016,
    "no_ask": 0.017,
-   "volume": 102532.38,
+   "volume": 132364.95,
    "close_time": "2026-12-09T19:45:00Z",
-   "minutes_left": 5.4
+   "minutes_left": 4.3
   },
   {
    "ticker": "KXSOL15M-26DEC091445-45",
    "title": "SOL price up in next 15 mins?",
-   "yes_bid": 0.909,
-   "yes_ask": 0.92,
-   "no_bid": 0.08,
-   "no_ask": 0.091,
-   "volume": 64548.34,
+   "yes_bid": 0.915,
+   "yes_ask": 0.916,
+   "no_bid": 0.084,
+   "no_ask": 0.085,
+   "volume": 81897.76,
    "close_time": "2026-12-09T19:45:00Z",
-   "minutes_left": 5.4
+   "minutes_left": 4.3
   },
   {
    "ticker": "KXXRP15M-26DEC091445-45",
    "title": "XRP price up in next 15 mins?",
-   "yes_bid": 0.922,
-   "yes_ask": 0.936,
-   "no_bid": 0.064,
-   "no_ask": 0.078,
-   "volume": 56591.82,
+   "yes_bid": 0.934,
+   "yes_ask": 0.94,
+   "no_bid": 0.06,
+   "no_ask": 0.066,
+   "volume": 67640.72,
    "close_time": "2026-12-09T19:45:00Z",
-   "minutes_left": 5.4
+   "minutes_left": 4.3
   },
   {
    "ticker": "KXDOGE15M-26DEC091445-45",
    "title": "DOGE price up in next 15 mins?",
-   "yes_bid": 0.924,
-   "yes_ask": 0.935,
-   "no_bid": 0.065,
-   "no_ask": 0.076,
-   "volume": 23979.56,
+   "yes_bid": 0.82,
+   "yes_ask": 0.83,
+   "no_bid": 0.17,
+   "no_ask": 0.18,
+   "volume": 29342.82,
    "close_time": "2026-12-09T19:45:00Z",
-   "minutes_left": 5.4
+   "minutes_left": 4.3
   }
  ]
 }
