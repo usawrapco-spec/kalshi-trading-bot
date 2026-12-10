@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T08:12:18Z",
+ "updated": "2026-12-10T08:17:23Z",
  "watchlist": {
   "series": [
    "KXBTC15M",
@@ -21,7 +21,7 @@
    "no_ask": 1.0,
    "volume": 5395509.19,
    "close_time": "2026-12-10T08:00:00Z",
-   "minutes_left": -12.3
+   "minutes_left": -17.4
   },
   {
    "ticker": "KXETH15M-26DEC100300-00",
@@ -32,7 +32,7 @@
    "no_ask": 1.0,
    "volume": 203875.62,
    "close_time": "2026-12-10T08:00:00Z",
-   "minutes_left": -12.3
+   "minutes_left": -17.4
   },
   {
    "ticker": "KXSOL15M-26DEC100300-00",
@@ -43,7 +43,7 @@
    "no_ask": 1.0,
    "volume": 137804.92,
    "close_time": "2026-12-10T08:00:00Z",
-   "minutes_left": -12.3
+   "minutes_left": -17.4
   },
   {
    "ticker": "KXXRP15M-26DEC100300-00",
@@ -54,7 +54,7 @@
    "no_ask": 0.001,
    "volume": 174122.24,
    "close_time": "2026-12-10T08:00:00Z",
-   "minutes_left": -12.3
+   "minutes_left": -17.4
   },
   {
    "ticker": "KXDOGE15M-26DEC100300-00",
@@ -65,7 +65,7 @@
    "no_ask": 0.001,
    "volume": 66184.11,
    "close_time": "2026-12-10T08:00:00Z",
-   "minutes_left": -12.3
+   "minutes_left": -17.4
   }
  ]
 }
