@@ -1,25 +1,26 @@
 # Grokbot — Kalshi paper trading (Grok-controlled, wide open)
 
-_Updated 2026-12-10T13:35:20Z · live Kalshi prices · paper money only_
+_Updated 2026-12-10T13:36:22Z · live Kalshi prices · paper money only_
 
 | Equity | Cash | Open value | Realized P&L | Closed trades | Win rate |
 |---|---|---|---|---|---|
-| **$98.33** | $98.00 | $0.33 | $-1.45 | 1172 | 12.7% |
+| **$98.19** | $97.89 | $0.29 | $-1.45 | 1172 | 12.7% |
 
 | Who | Closed trades | Win rate | Realized P&L | Open | Open value |
 |---|---|---|---|---|---|
-| AUTO | 1172 | 12.7% | $-1.45 | 4 | $0.32 |
+| AUTO | 1172 | 12.7% | $-1.45 | 5 | $0.30 |
 
 _Auto strategy: ON — Cheap longshot (the old winning config): BTC 15-min, buy $0.03-$0.20, hold to settle_
 
-## Open positions (4)
+## Open positions (5)
 
 | ID | Ticker | Side | Qty | Entry | Bid now | Unrealized | Min left | Note |
 |---|---|---|---|---|---|---|---|---|
-| auto_KXBTC15M-26DEC100845-45_yes_1 | KXBTC15M-26DEC100845-45 | YES | 1 | $0.17 | $0.08 | $-0.10 | 9.7 | auto tranche 1 |
-| auto_KXBTC15M-26DEC100845-45_yes_2 | KXBTC15M-26DEC100845-45 | YES | 1 | $0.12 | $0.08 | $-0.05 | 9.7 | auto tranche 2 |
-| auto_KXBTC15M-26DEC100845-45_yes_3 | KXBTC15M-26DEC100845-45 | YES | 1 | $0.11 | $0.08 | $-0.04 | 9.7 | auto tranche 3 |
-| auto_KXBTC15M-26DEC100845-45_yes_4 | KXBTC15M-26DEC100845-45 | YES | 1 | $0.10 | $0.08 | $-0.02 | 9.7 | auto tranche 4 |
+| auto_KXBTC15M-26DEC100845-45_yes_1 | KXBTC15M-26DEC100845-45 | YES | 1 | $0.17 | $0.06 | $-0.12 | 8.6 | auto tranche 1 |
+| auto_KXBTC15M-26DEC100845-45_yes_2 | KXBTC15M-26DEC100845-45 | YES | 1 | $0.12 | $0.06 | $-0.07 | 8.6 | auto tranche 2 |
+| auto_KXBTC15M-26DEC100845-45_yes_3 | KXBTC15M-26DEC100845-45 | YES | 1 | $0.11 | $0.06 | $-0.06 | 8.6 | auto tranche 3 |
+| auto_KXBTC15M-26DEC100845-45_yes_4 | KXBTC15M-26DEC100845-45 | YES | 1 | $0.10 | $0.06 | $-0.05 | 8.6 | auto tranche 4 |
+| auto_KXBTC15M-26DEC100845-45_yes_5 | KXBTC15M-26DEC100845-45 | YES | 1 | $0.10 | $0.06 | $-0.05 | 8.6 | auto tranche 5 |
 
 ## Recent closed trades
 
