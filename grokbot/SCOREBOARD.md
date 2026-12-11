@@ -1,25 +1,26 @@
 # Grokbot — Kalshi paper trading (Grok-controlled, wide open)
 
-_Updated 2026-12-11T03:04:39Z · live Kalshi prices · paper money only_
+_Updated 2026-12-11T03:05:41Z · live Kalshi prices · paper money only_
 
 | Equity | Cash | Open value | Realized P&L | Closed trades | Win rate |
 |---|---|---|---|---|---|
-| **$100.40** | $100.13 | $0.27 | $+0.57 | 1337 | 12.8% |
+| **$100.39** | $100.07 | $0.32 | $+0.57 | 1337 | 12.8% |
 
 | Who | Closed trades | Win rate | Realized P&L | Open | Open value |
 |---|---|---|---|---|---|
-| AUTO | 1337 | 12.8% | $+0.57 | 4 | $0.28 |
+| AUTO | 1337 | 12.8% | $+0.57 | 5 | $0.30 |
 
 _Auto strategy: ON — Cheap longshot (the old winning config): BTC 15-min, buy $0.03-$0.20, hold to settle_
 
-## Open positions (4)
+## Open positions (5)
 
 | ID | Ticker | Side | Qty | Entry | Bid now | Unrealized | Min left | Note |
 |---|---|---|---|---|---|---|---|---|
-| auto_KXBTC15M-26DEC102215-15_yes_1 | KXBTC15M-26DEC102215-15 | YES | 1 | $0.13 | $0.07 | $-0.07 | 10.3 | auto tranche 1 |
-| auto_KXBTC15M-26DEC102215-15_yes_2 | KXBTC15M-26DEC102215-15 | YES | 1 | $0.09 | $0.07 | $-0.03 | 10.3 | auto tranche 2 |
-| auto_KXBTC15M-26DEC102215-15_yes_3 | KXBTC15M-26DEC102215-15 | YES | 1 | $0.07 | $0.07 | $-0.02 | 10.3 | auto tranche 3 |
-| auto_KXBTC15M-26DEC102215-15_yes_4 | KXBTC15M-26DEC102215-15 | YES | 1 | $0.07 | $0.07 | $-0.01 | 10.3 | auto tranche 4 |
+| auto_KXBTC15M-26DEC102215-15_yes_1 | KXBTC15M-26DEC102215-15 | YES | 1 | $0.13 | $0.06 | $-0.08 | 9.3 | auto tranche 1 |
+| auto_KXBTC15M-26DEC102215-15_yes_2 | KXBTC15M-26DEC102215-15 | YES | 1 | $0.09 | $0.06 | $-0.03 | 9.3 | auto tranche 2 |
+| auto_KXBTC15M-26DEC102215-15_yes_3 | KXBTC15M-26DEC102215-15 | YES | 1 | $0.07 | $0.06 | $-0.02 | 9.3 | auto tranche 3 |
+| auto_KXBTC15M-26DEC102215-15_yes_4 | KXBTC15M-26DEC102215-15 | YES | 1 | $0.07 | $0.06 | $-0.02 | 9.3 | auto tranche 4 |
+| auto_KXBTC15M-26DEC102215-15_yes_5 | KXBTC15M-26DEC102215-15 | YES | 1 | $0.05 | $0.06 | $+0.00 | 9.3 | auto tranche 5 |
 
 ## Recent closed trades
 
