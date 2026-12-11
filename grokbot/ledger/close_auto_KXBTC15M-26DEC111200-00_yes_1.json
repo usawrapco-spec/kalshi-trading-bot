@@ -1,0 +1,9 @@
+{
+ "fee": 0.0,
+ "note": "",
+ "position": "auto_KXBTC15M-26DEC111200-00_yes_1",
+ "price": 1.0,
+ "reason": "settled yes",
+ "ts": "2026-12-11T17:00:00Z",
+ "type": "close"
+}
