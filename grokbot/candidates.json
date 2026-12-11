@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T17:15:43Z",
+ "updated": "2026-12-11T17:16:45Z",
  "watchlist": {
   "series": [
    "KXBTC15M",
@@ -10,51 +10,62 @@
   ],
   "tickers": []
  },
- "count": 4,
+ "count": 5,
  "markets": [
   {
    "ticker": "KXBTC15M-26DEC111230-30",
    "title": "BTC price up in next 15 mins?",
-   "yes_bid": 0.46,
-   "yes_ask": 0.47,
-   "no_bid": 0.53,
-   "no_ask": 0.54,
-   "volume": 32307.86,
+   "yes_bid": 0.39,
+   "yes_ask": 0.4,
+   "no_bid": 0.6,
+   "no_ask": 0.61,
+   "volume": 407113.99,
    "close_time": "2026-12-11T17:30:00Z",
-   "minutes_left": 14.3
+   "minutes_left": 13.2
   },
   {
    "ticker": "KXETH15M-26DEC111230-30",
    "title": "ETH price up in next 15 mins?",
-   "yes_bid": 0.42,
-   "yes_ask": 0.43,
-   "no_bid": 0.57,
-   "no_ask": 0.58,
-   "volume": 2342.27,
+   "yes_bid": 0.36,
+   "yes_ask": 0.37,
+   "no_bid": 0.63,
+   "no_ask": 0.64,
+   "volume": 7560.7,
    "close_time": "2026-12-11T17:30:00Z",
-   "minutes_left": 14.3
+   "minutes_left": 13.2
   },
   {
    "ticker": "KXSOL15M-26DEC111230-30",
    "title": "SOL price up in next 15 mins?",
-   "yes_bid": 0.53,
-   "yes_ask": 0.54,
-   "no_bid": 0.46,
-   "no_ask": 0.47,
-   "volume": 977.78,
+   "yes_bid": 0.57,
+   "yes_ask": 0.58,
+   "no_bid": 0.42,
+   "no_ask": 0.43,
+   "volume": 3989.23,
    "close_time": "2026-12-11T17:30:00Z",
-   "minutes_left": 14.3
+   "minutes_left": 13.2
   },
   {
    "ticker": "KXXRP15M-26DEC111230-30",
    "title": "XRP price up in next 15 mins?",
-   "yes_bid": 0.46,
+   "yes_bid": 0.45,
+   "yes_ask": 0.46,
+   "no_bid": 0.54,
+   "no_ask": 0.55,
+   "volume": 10007.37,
+   "close_time": "2026-12-11T17:30:00Z",
+   "minutes_left": 13.2
+  },
+  {
+   "ticker": "KXDOGE15M-26DEC111230-30",
+   "title": "DOGE price up in next 15 mins?",
+   "yes_bid": 0.45,
    "yes_ask": 0.47,
    "no_bid": 0.53,
-   "no_ask": 0.54,
-   "volume": 418.01,
+   "no_ask": 0.55,
+   "volume": 1296.54,
    "close_time": "2026-12-11T17:30:00Z",
-   "minutes_left": 14.3
+   "minutes_left": 13.2
   }
  ]
 }
