@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T07:36:48Z",
+ "updated": "2026-12-11T07:37:50Z",
  "watchlist": {
   "series": [
    "KXBTC15M",
@@ -15,13 +15,13 @@
   {
    "ticker": "KXBTC15M-26DEC110245-45",
    "title": "BTC price up in next 15 mins?",
-   "yes_bid": 0.074,
-   "yes_ask": 0.075,
-   "no_bid": 0.925,
-   "no_ask": 0.926,
-   "volume": 2075648.13,
+   "yes_bid": 0.051,
+   "yes_ask": 0.052,
+   "no_bid": 0.948,
+   "no_ask": 0.949,
+   "volume": 2326603.91,
    "close_time": "2026-12-11T07:45:00Z",
-   "minutes_left": 8.2
+   "minutes_left": 7.2
   },
   {
    "ticker": "KXETH15M-26DEC110245-45",
@@ -30,42 +30,42 @@
    "yes_ask": 0.03,
    "no_bid": 0.97,
    "no_ask": 0.971,
-   "volume": 66455.39,
+   "volume": 78117.09,
    "close_time": "2026-12-11T07:45:00Z",
-   "minutes_left": 8.2
+   "minutes_left": 7.2
   },
   {
    "ticker": "KXSOL15M-26DEC110245-45",
    "title": "SOL price up in next 15 mins?",
-   "yes_bid": 0.016,
-   "yes_ask": 0.017,
-   "no_bid": 0.983,
-   "no_ask": 0.984,
-   "volume": 53525.34,
+   "yes_bid": 0.017,
+   "yes_ask": 0.019,
+   "no_bid": 0.981,
+   "no_ask": 0.983,
+   "volume": 62423.86,
    "close_time": "2026-12-11T07:45:00Z",
-   "minutes_left": 8.2
+   "minutes_left": 7.2
   },
   {
    "ticker": "KXXRP15M-26DEC110245-45",
    "title": "XRP price up in next 15 mins?",
-   "yes_bid": 0.086,
-   "yes_ask": 0.088,
-   "no_bid": 0.912,
-   "no_ask": 0.914,
-   "volume": 44263.16,
+   "yes_bid": 0.084,
+   "yes_ask": 0.085,
+   "no_bid": 0.915,
+   "no_ask": 0.916,
+   "volume": 46322.05,
    "close_time": "2026-12-11T07:45:00Z",
-   "minutes_left": 8.2
+   "minutes_left": 7.2
   },
   {
    "ticker": "KXDOGE15M-26DEC110245-45",
    "title": "DOGE price up in next 15 mins?",
-   "yes_bid": 0.05,
-   "yes_ask": 0.051,
-   "no_bid": 0.949,
-   "no_ask": 0.95,
-   "volume": 23308.58,
+   "yes_bid": 0.07,
+   "yes_ask": 0.071,
+   "no_bid": 0.929,
+   "no_ask": 0.93,
+   "volume": 25483.84,
    "close_time": "2026-12-11T07:45:00Z",
-   "minutes_left": 8.2
+   "minutes_left": 7.2
   }
  ]
 }
