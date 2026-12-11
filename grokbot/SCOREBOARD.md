@@ -1,25 +1,26 @@
 # Grokbot — Kalshi paper trading (Grok-controlled, wide open)
 
-_Updated 2026-12-11T18:24:44Z · live Kalshi prices · paper money only_
+_Updated 2026-12-11T18:26:47Z · live Kalshi prices · paper money only_
 
 | Equity | Cash | Open value | Realized P&L | Closed trades | Win rate |
 |---|---|---|---|---|---|
-| **$97.64** | $97.56 | $0.08 | $-1.89 | 1533 | 12.6% |
+| **$100.83** | $97.38 | $3.45 | $-1.89 | 1533 | 12.6% |
 
 | Who | Closed trades | Win rate | Realized P&L | Open | Open value |
 |---|---|---|---|---|---|
-| AUTO | 1533 | 12.6% | $-1.89 | 4 | $0.08 |
+| AUTO | 1533 | 12.6% | $-1.89 | 5 | $3.45 |
 
 _Auto strategy: ON — Cheap longshot (the old winning config): BTC 15-min, buy $0.03-$0.20, hold to settle_
 
-## Open positions (4)
+## Open positions (5)
 
 | ID | Ticker | Side | Qty | Entry | Bid now | Unrealized | Min left | Note |
 |---|---|---|---|---|---|---|---|---|
-| auto_KXBTC15M-26DEC111330-30_yes_1 | KXBTC15M-26DEC111330-30 | YES | 1 | $0.10 | $0.02 | $-0.09 | 5.3 | auto tranche 1 |
-| auto_KXBTC15M-26DEC111330-30_yes_2 | KXBTC15M-26DEC111330-30 | YES | 1 | $0.19 | $0.02 | $-0.19 | 5.3 | auto tranche 2 |
-| auto_KXBTC15M-26DEC111330-30_yes_3 | KXBTC15M-26DEC111330-30 | YES | 1 | $0.19 | $0.02 | $-0.19 | 5.3 | auto tranche 3 |
-| auto_KXBTC15M-26DEC111330-30_yes_4 | KXBTC15M-26DEC111330-30 | YES | 1 | $0.04 | $0.02 | $-0.02 | 5.3 | auto tranche 4 |
+| auto_KXBTC15M-26DEC111330-30_yes_1 | KXBTC15M-26DEC111330-30 | YES | 1 | $0.10 | $0.82 | $+0.71 | 3.2 | auto tranche 1 |
+| auto_KXBTC15M-26DEC111330-30_yes_2 | KXBTC15M-26DEC111330-30 | YES | 1 | $0.19 | $0.82 | $+0.61 | 3.2 | auto tranche 2 |
+| auto_KXBTC15M-26DEC111330-30_yes_3 | KXBTC15M-26DEC111330-30 | YES | 1 | $0.19 | $0.82 | $+0.61 | 3.2 | auto tranche 3 |
+| auto_KXBTC15M-26DEC111330-30_yes_4 | KXBTC15M-26DEC111330-30 | YES | 1 | $0.04 | $0.82 | $+0.77 | 3.2 | auto tranche 4 |
+| auto_KXBTC15M-26DEC111330-30_no_1 | KXBTC15M-26DEC111330-30 | NO | 1 | $0.17 | $0.17 | $-0.01 | 3.2 | auto tranche 1 |
 
 ## Recent closed trades
 
