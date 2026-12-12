@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T19:10:26Z",
+ "updated": "2026-12-12T19:11:31Z",
  "watchlist": {
   "series": [
    "KXBTC15M",
@@ -15,24 +15,24 @@
   {
    "ticker": "KXBTC15M-26DEC121415-15",
    "title": "BTC price up in next 15 mins?",
-   "yes_bid": 0.8,
-   "yes_ask": 0.81,
-   "no_bid": 0.19,
-   "no_ask": 0.2,
-   "volume": 2071215.42,
+   "yes_bid": 0.83,
+   "yes_ask": 0.84,
+   "no_bid": 0.16,
+   "no_ask": 0.17,
+   "volume": 2373590.16,
    "close_time": "2026-12-12T19:15:00Z",
-   "minutes_left": 4.6
+   "minutes_left": 3.5
   },
   {
    "ticker": "KXETH15M-26DEC121415-15",
    "title": "ETH price up in next 15 mins?",
-   "yes_bid": 0.85,
-   "yes_ask": 0.86,
-   "no_bid": 0.14,
-   "no_ask": 0.15,
-   "volume": 55616.74,
+   "yes_bid": 0.945,
+   "yes_ask": 0.946,
+   "no_bid": 0.054,
+   "no_ask": 0.055,
+   "volume": 81336.77,
    "close_time": "2026-12-12T19:15:00Z",
-   "minutes_left": 4.6
+   "minutes_left": 3.5
   },
   {
    "ticker": "KXSOL15M-26DEC121415-15",
@@ -41,31 +41,31 @@
    "yes_ask": 0.8,
    "no_bid": 0.2,
    "no_ask": 0.21,
-   "volume": 57525.7,
+   "volume": 69070.62,
    "close_time": "2026-12-12T19:15:00Z",
-   "minutes_left": 4.6
+   "minutes_left": 3.5
   },
   {
    "ticker": "KXXRP15M-26DEC121415-15",
    "title": "XRP price up in next 15 mins?",
-   "yes_bid": 0.971,
-   "yes_ask": 0.972,
-   "no_bid": 0.028,
-   "no_ask": 0.029,
-   "volume": 59821.02,
+   "yes_bid": 0.983,
+   "yes_ask": 0.985,
+   "no_bid": 0.015,
+   "no_ask": 0.017,
+   "volume": 73439.97,
    "close_time": "2026-12-12T19:15:00Z",
-   "minutes_left": 4.6
+   "minutes_left": 3.5
   },
   {
    "ticker": "KXDOGE15M-26DEC121415-15",
    "title": "DOGE price up in next 15 mins?",
-   "yes_bid": 0.5,
-   "yes_ask": 0.51,
-   "no_bid": 0.49,
-   "no_ask": 0.5,
-   "volume": 56589.35,
+   "yes_bid": 0.52,
+   "yes_ask": 0.54,
+   "no_bid": 0.46,
+   "no_ask": 0.48,
+   "volume": 67190.13,
    "close_time": "2026-12-12T19:15:00Z",
-   "minutes_left": 4.6
+   "minutes_left": 3.5
   }
  ]
 }
