@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T03:51:59Z",
+ "updated": "2026-12-12T03:53:01Z",
  "watchlist": {
   "series": [
    "KXBTC15M",
@@ -15,35 +15,35 @@
   {
    "ticker": "KXBTC15M-26DEC112300-00",
    "title": "BTC price up in next 15 mins?",
-   "yes_bid": 0.14,
-   "yes_ask": 0.15,
-   "no_bid": 0.85,
-   "no_ask": 0.86,
-   "volume": 1964324.47,
-   "close_time": "2026-12-12T04:00:00Z",
-   "minutes_left": 8.0
-  },
-  {
-   "ticker": "KXETH15M-26DEC112300-00",
-   "title": "ETH price up in next 15 mins?",
    "yes_bid": 0.13,
    "yes_ask": 0.14,
    "no_bid": 0.86,
    "no_ask": 0.87,
-   "volume": 71659.18,
+   "volume": 2221464.62,
    "close_time": "2026-12-12T04:00:00Z",
-   "minutes_left": 8.0
+   "minutes_left": 7.0
+  },
+  {
+   "ticker": "KXETH15M-26DEC112300-00",
+   "title": "ETH price up in next 15 mins?",
+   "yes_bid": 0.15,
+   "yes_ask": 0.16,
+   "no_bid": 0.84,
+   "no_ask": 0.85,
+   "volume": 83576.65,
+   "close_time": "2026-12-12T04:00:00Z",
+   "minutes_left": 7.0
   },
   {
    "ticker": "KXSOL15M-26DEC112300-00",
    "title": "SOL price up in next 15 mins?",
-   "yes_bid": 0.22,
-   "yes_ask": 0.23,
-   "no_bid": 0.77,
-   "no_ask": 0.78,
-   "volume": 30039.16,
+   "yes_bid": 0.13,
+   "yes_ask": 0.14,
+   "no_bid": 0.86,
+   "no_ask": 0.87,
+   "volume": 36775.59,
    "close_time": "2026-12-12T04:00:00Z",
-   "minutes_left": 8.0
+   "minutes_left": 7.0
   },
   {
    "ticker": "KXXRP15M-26DEC112300-00",
@@ -52,20 +52,20 @@
    "yes_ask": 0.29,
    "no_bid": 0.71,
    "no_ask": 0.72,
-   "volume": 64402.14,
+   "volume": 68031.51,
    "close_time": "2026-12-12T04:00:00Z",
-   "minutes_left": 8.0
+   "minutes_left": 7.0
   },
   {
    "ticker": "KXDOGE15M-26DEC112300-00",
    "title": "DOGE price up in next 15 mins?",
-   "yes_bid": 0.16,
-   "yes_ask": 0.17,
-   "no_bid": 0.83,
-   "no_ask": 0.84,
-   "volume": 36645.64,
+   "yes_bid": 0.1,
+   "yes_ask": 0.11,
+   "no_bid": 0.89,
+   "no_ask": 0.9,
+   "volume": 38389.24,
    "close_time": "2026-12-12T04:00:00Z",
-   "minutes_left": 8.0
+   "minutes_left": 7.0
   }
  ]
 }
