@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T05:21:55Z",
+ "updated": "2026-12-12T05:22:57Z",
  "watchlist": {
   "series": [
    "KXBTC15M",
@@ -15,57 +15,57 @@
   {
    "ticker": "KXBTC15M-26DEC120030-30",
    "title": "BTC price up in next 15 mins?",
-   "yes_bid": 0.059,
-   "yes_ask": 0.06,
-   "no_bid": 0.94,
-   "no_ask": 0.941,
-   "volume": 2011682.56,
+   "yes_bid": 0.12,
+   "yes_ask": 0.13,
+   "no_bid": 0.87,
+   "no_ask": 0.88,
+   "volume": 2267323.33,
    "close_time": "2026-12-12T05:30:00Z",
-   "minutes_left": 8.1
+   "minutes_left": 7.0
   },
   {
    "ticker": "KXETH15M-26DEC120030-30",
    "title": "ETH price up in next 15 mins?",
    "yes_bid": 0.27,
-   "yes_ask": 0.29,
-   "no_bid": 0.71,
+   "yes_ask": 0.28,
+   "no_bid": 0.72,
    "no_ask": 0.73,
-   "volume": 71861.65,
+   "volume": 83409.26,
    "close_time": "2026-12-12T05:30:00Z",
-   "minutes_left": 8.1
+   "minutes_left": 7.0
   },
   {
    "ticker": "KXSOL15M-26DEC120030-30",
    "title": "SOL price up in next 15 mins?",
-   "yes_bid": 0.31,
-   "yes_ask": 0.32,
-   "no_bid": 0.68,
-   "no_ask": 0.69,
-   "volume": 43583.49,
+   "yes_bid": 0.49,
+   "yes_ask": 0.5,
+   "no_bid": 0.5,
+   "no_ask": 0.51,
+   "volume": 57192.36,
    "close_time": "2026-12-12T05:30:00Z",
-   "minutes_left": 8.1
+   "minutes_left": 7.0
   },
   {
    "ticker": "KXXRP15M-26DEC120030-30",
    "title": "XRP price up in next 15 mins?",
-   "yes_bid": 0.64,
-   "yes_ask": 0.65,
-   "no_bid": 0.35,
-   "no_ask": 0.36,
-   "volume": 63421.19,
+   "yes_bid": 0.66,
+   "yes_ask": 0.67,
+   "no_bid": 0.33,
+   "no_ask": 0.34,
+   "volume": 73127.12,
    "close_time": "2026-12-12T05:30:00Z",
-   "minutes_left": 8.1
+   "minutes_left": 7.0
   },
   {
    "ticker": "KXDOGE15M-26DEC120030-30",
    "title": "DOGE price up in next 15 mins?",
-   "yes_bid": 0.6,
-   "yes_ask": 0.61,
-   "no_bid": 0.39,
-   "no_ask": 0.4,
-   "volume": 29501.68,
+   "yes_bid": 0.57,
+   "yes_ask": 0.58,
+   "no_bid": 0.42,
+   "no_ask": 0.43,
+   "volume": 32036.84,
    "close_time": "2026-12-12T05:30:00Z",
-   "minutes_left": 8.1
+   "minutes_left": 7.0
   }
  ]
 }
