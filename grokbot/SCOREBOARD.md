@@ -1,25 +1,26 @@
 # Grokbot — Kalshi paper trading (Grok-controlled, wide open)
 
-_Updated 2026-12-12T12:39:03Z · live Kalshi prices · paper money only_
+_Updated 2026-12-12T12:40:06Z · live Kalshi prices · paper money only_
 
 | Equity | Cash | Open value | Realized P&L | Closed trades | Win rate |
 |---|---|---|---|---|---|
-| **$86.64** | $84.64 | $2.00 | $-14.85 | 1742 | 11.9% |
+| **$86.62** | $84.59 | $2.02 | $-14.85 | 1742 | 11.9% |
 
 | Who | Closed trades | Win rate | Realized P&L | Open | Open value |
 |---|---|---|---|---|---|
-| AUTO | 1742 | 11.9% | $-14.85 | 4 | $2.00 |
+| AUTO | 1742 | 11.9% | $-14.85 | 5 | $2.00 |
 
 _Auto strategy: ON — Cheap longshot (the old winning config): BTC 15-min, buy $0.03-$0.20, hold to settle_
 
-## Open positions (4)
+## Open positions (5)
 
 | ID | Ticker | Side | Qty | Entry | Bid now | Unrealized | Min left | Note |
 |---|---|---|---|---|---|---|---|---|
-| auto_KXBTC15M-26DEC120745-45_no_1 | KXBTC15M-26DEC120745-45 | NO | 1 | $0.16 | $0.91 | $+0.74 | 5.9 | auto tranche 1 |
-| auto_KXBTC15M-26DEC120745-45_no_2 | KXBTC15M-26DEC120745-45 | NO | 1 | $0.18 | $0.91 | $+0.71 | 5.9 | auto tranche 2 |
-| auto_KXBTC15M-26DEC120745-45_yes_1 | KXBTC15M-26DEC120745-45 | YES | 1 | $0.08 | $0.09 | $+0.00 | 5.9 | auto tranche 1 |
-| auto_KXBTC15M-26DEC120745-45_yes_2 | KXBTC15M-26DEC120745-45 | YES | 1 | $0.09 | $0.09 | $-0.01 | 5.9 | auto tranche 2 |
+| auto_KXBTC15M-26DEC120745-45_no_1 | KXBTC15M-26DEC120745-45 | NO | 1 | $0.16 | $0.97 | $+0.80 | 4.9 | auto tranche 1 |
+| auto_KXBTC15M-26DEC120745-45_no_2 | KXBTC15M-26DEC120745-45 | NO | 1 | $0.18 | $0.97 | $+0.77 | 4.9 | auto tranche 2 |
+| auto_KXBTC15M-26DEC120745-45_yes_1 | KXBTC15M-26DEC120745-45 | YES | 1 | $0.08 | $0.03 | $-0.06 | 4.9 | auto tranche 1 |
+| auto_KXBTC15M-26DEC120745-45_yes_2 | KXBTC15M-26DEC120745-45 | YES | 1 | $0.09 | $0.03 | $-0.08 | 4.9 | auto tranche 2 |
+| auto_KXBTC15M-26DEC120745-45_yes_3 | KXBTC15M-26DEC120745-45 | YES | 1 | $0.03 | $0.03 | $-0.02 | 4.9 | auto tranche 3 |
 
 ## Recent closed trades
 
