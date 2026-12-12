@@ -1,24 +1,24 @@
 {
- "updated": "2026-12-12T07:11:14Z",
+ "updated": "2026-12-12T07:15:18Z",
  "bankroll_start": 100.0,
- "cash": 84.52,
- "open_value": 0.29,
- "equity": 84.81,
- "realized_pnl": -15.31,
- "trades_closed": 1676,
- "wins": 198,
+ "cash": 85.52,
+ "open_value": 0,
+ "equity": 85.52,
+ "realized_pnl": -14.53,
+ "trades_closed": 1677,
+ "wins": 199,
  "losses": 1478,
- "win_rate": 11.8,
+ "win_rate": 11.9,
  "by_source": {
   "auto": {
-   "realized_pnl": -15.31,
-   "wins": 198,
+   "realized_pnl": -14.53,
+   "wins": 199,
    "losses": 1478,
-   "open": 1,
-   "open_value": 0.29,
-   "cost_open": 0.22,
-   "trades": 1676,
-   "win_rate": 11.8
+   "open": 0,
+   "open_value": 0.0,
+   "cost_open": 0.0,
+   "trades": 1677,
+   "win_rate": 11.9
   }
  },
  "strategy": {
@@ -33,24 +33,22 @@
   "contracts": 1,
   "max_tranches_per_market_side": 20
  },
- "open_positions": [
+ "open_positions": [],
+ "closed_positions": [
   {
    "id": "auto_KXBTC15M-26DEC120215-15_yes_1",
    "ticker": "KXBTC15M-26DEC120215-15",
-   "title": "BTC price up in next 15 mins?",
    "side": "yes",
    "contracts": 1,
    "entry": 0.2,
-   "bid": 0.29,
-   "ask": 0.3,
-   "minutes_left": 3.8,
-   "unrealized": 0.07,
+   "exit": 1.0,
+   "reason": "settled yes",
+   "pnl": 0.78,
    "opened": "2026-12-12T07:11:14Z",
+   "closed": "2026-12-12T07:15:00Z",
    "note": "auto tranche 1",
    "source": "auto"
-  }
- ],
- "closed_positions": [
+  },
   {
    "id": "auto_KXBTC15M-26DEC120200-00_no_1",
    "ticker": "KXBTC15M-26DEC120200-00",
@@ -2835,20 +2833,6 @@
    "opened": "2026-12-11T14:22:18Z",
    "closed": "2026-12-11T14:30:00Z",
    "note": "auto tranche 5",
-   "source": "auto"
-  },
-  {
-   "id": "auto_KXBTC15M-26DEC110930-30_no_6",
-   "ticker": "KXBTC15M-26DEC110930-30",
-   "side": "no",
-   "contracts": 1,
-   "entry": 0.043,
-   "exit": 0.0,
-   "reason": "settled yes",
-   "pnl": -0.05,
-   "opened": "2026-12-11T14:23:20Z",
-   "closed": "2026-12-11T14:30:00Z",
-   "note": "auto tranche 6",
    "source": "auto"
   }
  ],
