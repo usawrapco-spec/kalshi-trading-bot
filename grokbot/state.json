@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13T21:47:51Z",
+ "updated": "2026-12-13T21:48:53Z",
  "bankroll_start": 100.0,
  "cash": 56.3,
  "open_value": 0.19,
@@ -43,7 +43,7 @@
    "entry": 0.19,
    "bid": 0.19,
    "ask": 0.2,
-   "minutes_left": 12.1,
+   "minutes_left": 11.1,
    "unrealized": -0.02,
    "opened": "2026-12-13T21:47:51Z",
    "note": "auto tranche 1",
