@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13T04:38:52Z",
+ "updated": "2026-12-13T04:39:54Z",
  "watchlist": {
   "series": [
    "KXBTC15M",
@@ -15,35 +15,35 @@
   {
    "ticker": "KXBTC15M-26DEC122345-45",
    "title": "BTC price up in next 15 mins?",
-   "yes_bid": 0.86,
-   "yes_ask": 0.87,
-   "no_bid": 0.13,
-   "no_ask": 0.14,
-   "volume": 1880590.39,
+   "yes_bid": 0.87,
+   "yes_ask": 0.88,
+   "no_bid": 0.12,
+   "no_ask": 0.13,
+   "volume": 2006304.46,
    "close_time": "2026-12-13T04:45:00Z",
-   "minutes_left": 6.1
+   "minutes_left": 5.1
   },
   {
    "ticker": "KXETH15M-26DEC122345-45",
    "title": "ETH price up in next 15 mins?",
-   "yes_bid": 0.83,
-   "yes_ask": 0.84,
-   "no_bid": 0.16,
-   "no_ask": 0.17,
-   "volume": 123644.49,
+   "yes_bid": 0.86,
+   "yes_ask": 0.87,
+   "no_bid": 0.13,
+   "no_ask": 0.14,
+   "volume": 131344.67,
    "close_time": "2026-12-13T04:45:00Z",
-   "minutes_left": 6.1
+   "minutes_left": 5.1
   },
   {
    "ticker": "KXSOL15M-26DEC122345-45",
    "title": "SOL price up in next 15 mins?",
-   "yes_bid": 0.82,
-   "yes_ask": 0.83,
-   "no_bid": 0.17,
-   "no_ask": 0.18,
-   "volume": 45516.13,
+   "yes_bid": 0.7,
+   "yes_ask": 0.71,
+   "no_bid": 0.29,
+   "no_ask": 0.3,
+   "volume": 52389.88,
    "close_time": "2026-12-13T04:45:00Z",
-   "minutes_left": 6.1
+   "minutes_left": 5.1
   },
   {
    "ticker": "KXXRP15M-26DEC122345-45",
@@ -52,20 +52,20 @@
    "yes_ask": 0.66,
    "no_bid": 0.34,
    "no_ask": 0.35,
-   "volume": 42712.51,
+   "volume": 47782.65,
    "close_time": "2026-12-13T04:45:00Z",
-   "minutes_left": 6.1
+   "minutes_left": 5.1
   },
   {
    "ticker": "KXDOGE15M-26DEC122345-45",
    "title": "DOGE price up in next 15 mins?",
-   "yes_bid": 0.965,
-   "yes_ask": 0.966,
-   "no_bid": 0.034,
-   "no_ask": 0.035,
-   "volume": 31492.92,
+   "yes_bid": 0.975,
+   "yes_ask": 0.983,
+   "no_bid": 0.017,
+   "no_ask": 0.025,
+   "volume": 41577.76,
    "close_time": "2026-12-13T04:45:00Z",
-   "minutes_left": 6.1
+   "minutes_left": 5.1
   }
  ]
 }
