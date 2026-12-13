@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13T18:41:53Z",
+ "updated": "2026-12-13T18:42:55Z",
  "watchlist": {
   "series": [
    "KXBTC15M",
@@ -15,46 +15,46 @@
   {
    "ticker": "KXBTC15M-26DEC131345-45",
    "title": "BTC price up in next 15 mins?",
-   "yes_bid": 0.916,
-   "yes_ask": 0.917,
-   "no_bid": 0.083,
-   "no_ask": 0.084,
-   "volume": 2210325.36,
+   "yes_bid": 0.913,
+   "yes_ask": 0.914,
+   "no_bid": 0.086,
+   "no_ask": 0.087,
+   "volume": 2695798.5,
    "close_time": "2026-12-13T18:45:00Z",
-   "minutes_left": 3.1
+   "minutes_left": 2.1
   },
   {
    "ticker": "KXETH15M-26DEC131345-45",
    "title": "ETH price up in next 15 mins?",
-   "yes_bid": 0.989,
-   "yes_ask": 0.99,
-   "no_bid": 0.01,
-   "no_ask": 0.011,
-   "volume": 106442.65,
+   "yes_bid": 0.998,
+   "yes_ask": 0.999,
+   "no_bid": 0.001,
+   "no_ask": 0.002,
+   "volume": 183058.76,
    "close_time": "2026-12-13T18:45:00Z",
-   "minutes_left": 3.1
+   "minutes_left": 2.1
   },
   {
    "ticker": "KXSOL15M-26DEC131345-45",
    "title": "SOL price up in next 15 mins?",
-   "yes_bid": 0.954,
-   "yes_ask": 0.955,
-   "no_bid": 0.045,
-   "no_ask": 0.046,
-   "volume": 39697.07,
+   "yes_bid": 0.88,
+   "yes_ask": 0.89,
+   "no_bid": 0.11,
+   "no_ask": 0.12,
+   "volume": 48490.42,
    "close_time": "2026-12-13T18:45:00Z",
-   "minutes_left": 3.1
+   "minutes_left": 2.1
   },
   {
    "ticker": "KXXRP15M-26DEC131345-45",
    "title": "XRP price up in next 15 mins?",
-   "yes_bid": 0.996,
-   "yes_ask": 0.997,
-   "no_bid": 0.003,
-   "no_ask": 0.004,
-   "volume": 95739.13,
+   "yes_bid": 0.998,
+   "yes_ask": 0.999,
+   "no_bid": 0.001,
+   "no_ask": 0.002,
+   "volume": 113491.24,
    "close_time": "2026-12-13T18:45:00Z",
-   "minutes_left": 3.1
+   "minutes_left": 2.1
   },
   {
    "ticker": "KXDOGE15M-26DEC131345-45",
@@ -63,9 +63,9 @@
    "yes_ask": 0.999,
    "no_bid": 0.001,
    "no_ask": 0.003,
-   "volume": 55442.6,
+   "volume": 65107.6,
    "close_time": "2026-12-13T18:45:00Z",
-   "minutes_left": 3.1
+   "minutes_left": 2.1
   }
  ]
 }
