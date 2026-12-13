@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13T17:25:22Z",
+ "updated": "2026-12-13T17:30:28Z",
  "watchlist": {
   "series": [
    "KXBTC15M",
@@ -10,62 +10,40 @@
   ],
   "tickers": []
  },
- "count": 5,
+ "count": 3,
  "markets": [
   {
    "ticker": "KXBTC15M-26DEC131230-30",
    "title": "BTC price up in next 15 mins?",
-   "yes_bid": 0.989,
-   "yes_ask": 0.99,
-   "no_bid": 0.01,
-   "no_ask": 0.011,
-   "volume": 2063623.58,
+   "yes_bid": 0.999,
+   "yes_ask": 1.0,
+   "no_bid": 0.0,
+   "no_ask": 0.001,
+   "volume": 4202072.4,
    "close_time": "2026-12-13T17:30:00Z",
-   "minutes_left": 4.6
-  },
-  {
-   "ticker": "KXETH15M-26DEC131230-30",
-   "title": "ETH price up in next 15 mins?",
-   "yes_bid": 0.991,
-   "yes_ask": 0.992,
-   "no_bid": 0.008,
-   "no_ask": 0.009,
-   "volume": 116841.75,
-   "close_time": "2026-12-13T17:30:00Z",
-   "minutes_left": 4.6
+   "minutes_left": -0.5
   },
   {
    "ticker": "KXSOL15M-26DEC131230-30",
    "title": "SOL price up in next 15 mins?",
-   "yes_bid": 0.996,
-   "yes_ask": 0.997,
-   "no_bid": 0.003,
-   "no_ask": 0.004,
-   "volume": 60847.17,
+   "yes_bid": 0.999,
+   "yes_ask": 1.0,
+   "no_bid": 0.0,
+   "no_ask": 0.001,
+   "volume": 144683.89,
    "close_time": "2026-12-13T17:30:00Z",
-   "minutes_left": 4.6
+   "minutes_left": -0.5
   },
   {
-   "ticker": "KXXRP15M-26DEC131230-30",
-   "title": "XRP price up in next 15 mins?",
-   "yes_bid": 0.995,
-   "yes_ask": 0.996,
-   "no_bid": 0.004,
-   "no_ask": 0.005,
-   "volume": 52520.21,
-   "close_time": "2026-12-13T17:30:00Z",
-   "minutes_left": 4.6
-  },
-  {
-   "ticker": "KXDOGE15M-26DEC131230-30",
+   "ticker": "KXDOGE15M-26DEC131245-45",
    "title": "DOGE price up in next 15 mins?",
-   "yes_bid": 0.926,
-   "yes_ask": 0.93,
-   "no_bid": 0.07,
-   "no_ask": 0.074,
-   "volume": 30963.96,
-   "close_time": "2026-12-13T17:30:00Z",
-   "minutes_left": 4.6
+   "yes_bid": 0.3,
+   "yes_ask": 0.31,
+   "no_bid": 0.69,
+   "no_ask": 0.7,
+   "volume": 939.66,
+   "close_time": "2026-12-13T17:45:00Z",
+   "minutes_left": 14.5
   }
  ]
 }
