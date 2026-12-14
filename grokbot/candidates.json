@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14T21:07:58Z",
+ "updated": "2026-12-14T21:09:01Z",
  "watchlist": {
   "series": [
    "KXBTC15M",
@@ -15,57 +15,57 @@
   {
    "ticker": "KXBTC15M-26DEC141615-15",
    "title": "BTC price up in next 15 mins?",
-   "yes_bid": 0.044,
-   "yes_ask": 0.045,
-   "no_bid": 0.955,
-   "no_ask": 0.956,
-   "volume": 2859598.93,
+   "yes_bid": 0.072,
+   "yes_ask": 0.073,
+   "no_bid": 0.927,
+   "no_ask": 0.928,
+   "volume": 3094071.55,
    "close_time": "2026-12-14T21:15:00Z",
-   "minutes_left": 7.0
+   "minutes_left": 6.0
   },
   {
    "ticker": "KXETH15M-26DEC141615-15",
    "title": "ETH price up in next 15 mins?",
-   "yes_bid": 0.013,
-   "yes_ask": 0.014,
-   "no_bid": 0.986,
-   "no_ask": 0.987,
-   "volume": 176668.33,
+   "yes_bid": 0.011,
+   "yes_ask": 0.012,
+   "no_bid": 0.988,
+   "no_ask": 0.989,
+   "volume": 191229.52,
    "close_time": "2026-12-14T21:15:00Z",
-   "minutes_left": 7.0
+   "minutes_left": 6.0
   },
   {
    "ticker": "KXSOL15M-26DEC141615-15",
    "title": "SOL price up in next 15 mins?",
-   "yes_bid": 0.1,
-   "yes_ask": 0.11,
-   "no_bid": 0.89,
-   "no_ask": 0.9,
-   "volume": 63956.91,
+   "yes_bid": 0.22,
+   "yes_ask": 0.24,
+   "no_bid": 0.76,
+   "no_ask": 0.78,
+   "volume": 71452.42,
    "close_time": "2026-12-14T21:15:00Z",
-   "minutes_left": 7.0
+   "minutes_left": 6.0
   },
   {
    "ticker": "KXXRP15M-26DEC141615-15",
    "title": "XRP price up in next 15 mins?",
-   "yes_bid": 0.04,
-   "yes_ask": 0.046,
-   "no_bid": 0.954,
-   "no_ask": 0.96,
-   "volume": 69706.06,
+   "yes_bid": 0.051,
+   "yes_ask": 0.053,
+   "no_bid": 0.947,
+   "no_ask": 0.949,
+   "volume": 73198.25,
    "close_time": "2026-12-14T21:15:00Z",
-   "minutes_left": 7.0
+   "minutes_left": 6.0
   },
   {
    "ticker": "KXDOGE15M-26DEC141615-15",
    "title": "DOGE price up in next 15 mins?",
-   "yes_bid": 0.051,
-   "yes_ask": 0.055,
-   "no_bid": 0.945,
-   "no_ask": 0.949,
-   "volume": 57210.34,
+   "yes_bid": 0.077,
+   "yes_ask": 0.083,
+   "no_bid": 0.917,
+   "no_ask": 0.923,
+   "volume": 61347.65,
    "close_time": "2026-12-14T21:15:00Z",
-   "minutes_left": 7.0
+   "minutes_left": 6.0
   }
  ]
 }
