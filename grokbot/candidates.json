@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15T19:38:59Z",
+ "updated": "2026-12-15T19:40:01Z",
  "watchlist": {
   "series": [
    "KXBTC15M",
@@ -15,24 +15,24 @@
   {
    "ticker": "KXBTC15M-26DEC151445-45",
    "title": "BTC price up in next 15 mins?",
-   "yes_bid": 0.14,
-   "yes_ask": 0.15,
-   "no_bid": 0.85,
-   "no_ask": 0.86,
-   "volume": 2127989.01,
+   "yes_bid": 0.35,
+   "yes_ask": 0.36,
+   "no_bid": 0.64,
+   "no_ask": 0.65,
+   "volume": 2411240.78,
    "close_time": "2026-12-15T19:45:00Z",
-   "minutes_left": 6.0
+   "minutes_left": 5.0
   },
   {
    "ticker": "KXETH15M-26DEC151445-45",
    "title": "ETH price up in next 15 mins?",
-   "yes_bid": 0.066,
-   "yes_ask": 0.067,
-   "no_bid": 0.933,
-   "no_ask": 0.934,
-   "volume": 83886.54,
+   "yes_bid": 0.045,
+   "yes_ask": 0.046,
+   "no_bid": 0.954,
+   "no_ask": 0.955,
+   "volume": 92839.52,
    "close_time": "2026-12-15T19:45:00Z",
-   "minutes_left": 6.0
+   "minutes_left": 5.0
   },
   {
    "ticker": "KXSOL15M-26DEC151445-45",
@@ -41,31 +41,31 @@
    "yes_ask": 0.29,
    "no_bid": 0.71,
    "no_ask": 0.72,
-   "volume": 39483.21,
+   "volume": 46590.75,
    "close_time": "2026-12-15T19:45:00Z",
-   "minutes_left": 6.0
+   "minutes_left": 5.0
   },
   {
    "ticker": "KXXRP15M-26DEC151445-45",
    "title": "XRP price up in next 15 mins?",
-   "yes_bid": 0.077,
-   "yes_ask": 0.089,
-   "no_bid": 0.911,
-   "no_ask": 0.923,
-   "volume": 49134.93,
+   "yes_bid": 0.023,
+   "yes_ask": 0.024,
+   "no_bid": 0.976,
+   "no_ask": 0.977,
+   "volume": 54882.83,
    "close_time": "2026-12-15T19:45:00Z",
-   "minutes_left": 6.0
+   "minutes_left": 5.0
   },
   {
    "ticker": "KXDOGE15M-26DEC151445-45",
    "title": "DOGE price up in next 15 mins?",
-   "yes_bid": 0.085,
-   "yes_ask": 0.098,
-   "no_bid": 0.902,
-   "no_ask": 0.915,
-   "volume": 17088.08,
+   "yes_bid": 0.15,
+   "yes_ask": 0.17,
+   "no_bid": 0.83,
+   "no_ask": 0.85,
+   "volume": 20151.01,
    "close_time": "2026-12-15T19:45:00Z",
-   "minutes_left": 6.0
+   "minutes_left": 5.0
   }
  ]
 }
