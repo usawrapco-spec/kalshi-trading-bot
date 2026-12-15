@@ -1,26 +1,27 @@
 # Grokbot — Kalshi paper trading (Grok-controlled, wide open)
 
-_Updated 2026-12-15T17:21:29Z · live Kalshi prices · paper money only_
+_Updated 2026-12-15T17:22:32Z · live Kalshi prices · paper money only_
 
 | Equity | Cash | Open value | Realized P&L | Closed trades | Win rate |
 |---|---|---|---|---|---|
-| **$47.37** | $47.11 | $0.26 | $-52.17 | 2655 | 10.7% |
+| **$47.59** | $47.03 | $0.56 | $-52.17 | 2655 | 10.7% |
 
 | Who | Closed trades | Win rate | Realized P&L | Open | Open value |
 |---|---|---|---|---|---|
-| AUTO | 2655 | 10.7% | $-52.17 | 5 | $0.25 |
+| AUTO | 2655 | 10.7% | $-52.17 | 6 | $0.54 |
 
 _Auto strategy: ON — Cheap longshot (the old winning config): BTC 15-min, buy $0.03-$0.20, hold to settle_
 
-## Open positions (5)
+## Open positions (6)
 
 | ID | Ticker | Side | Qty | Entry | Bid now | Unrealized | Min left | Note |
 |---|---|---|---|---|---|---|---|---|
-| auto_KXBTC15M-26DEC151230-30_yes_1 | KXBTC15M-26DEC151230-30 | YES | 1 | $0.20 | $0.05 | $-0.17 | 8.5 | auto tranche 1 |
-| auto_KXBTC15M-26DEC151230-30_yes_2 | KXBTC15M-26DEC151230-30 | YES | 1 | $0.19 | $0.05 | $-0.16 | 8.5 | auto tranche 2 |
-| auto_KXBTC15M-26DEC151230-30_yes_3 | KXBTC15M-26DEC151230-30 | YES | 1 | $0.17 | $0.05 | $-0.13 | 8.5 | auto tranche 3 |
-| auto_KXBTC15M-26DEC151230-30_yes_4 | KXBTC15M-26DEC151230-30 | YES | 1 | $0.09 | $0.05 | $-0.05 | 8.5 | auto tranche 4 |
-| auto_KXBTC15M-26DEC151230-30_yes_5 | KXBTC15M-26DEC151230-30 | YES | 1 | $0.05 | $0.05 | $-0.01 | 8.5 | auto tranche 5 |
+| auto_KXBTC15M-26DEC151230-30_yes_1 | KXBTC15M-26DEC151230-30 | YES | 1 | $0.20 | $0.09 | $-0.13 | 7.5 | auto tranche 1 |
+| auto_KXBTC15M-26DEC151230-30_yes_2 | KXBTC15M-26DEC151230-30 | YES | 1 | $0.19 | $0.09 | $-0.12 | 7.5 | auto tranche 2 |
+| auto_KXBTC15M-26DEC151230-30_yes_3 | KXBTC15M-26DEC151230-30 | YES | 1 | $0.17 | $0.09 | $-0.09 | 7.5 | auto tranche 3 |
+| auto_KXBTC15M-26DEC151230-30_yes_4 | KXBTC15M-26DEC151230-30 | YES | 1 | $0.09 | $0.09 | $-0.01 | 7.5 | auto tranche 4 |
+| auto_KXBTC15M-26DEC151230-30_yes_5 | KXBTC15M-26DEC151230-30 | YES | 1 | $0.05 | $0.09 | $+0.03 | 7.5 | auto tranche 5 |
+| auto_KXBTC15M-26DEC151230-30_yes_6 | KXBTC15M-26DEC151230-30 | YES | 1 | $0.07 | $0.09 | $+0.01 | 7.5 | auto tranche 6 |
 
 ## Recent closed trades
 
