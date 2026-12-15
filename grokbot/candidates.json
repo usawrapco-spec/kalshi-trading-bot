@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15T14:53:32Z",
+ "updated": "2026-12-15T14:54:34Z",
  "watchlist": {
   "series": [
    "KXBTC15M",
@@ -15,46 +15,46 @@
   {
    "ticker": "KXBTC15M-26DEC151000-00",
    "title": "BTC price up in next 15 mins?",
-   "yes_bid": 0.931,
-   "yes_ask": 0.932,
-   "no_bid": 0.068,
-   "no_ask": 0.069,
-   "volume": 1453060.22,
+   "yes_bid": 0.88,
+   "yes_ask": 0.89,
+   "no_bid": 0.11,
+   "no_ask": 0.12,
+   "volume": 1621480.22,
    "close_time": "2026-12-15T15:00:00Z",
-   "minutes_left": 6.5
+   "minutes_left": 5.4
   },
   {
    "ticker": "KXETH15M-26DEC151000-00",
    "title": "ETH price up in next 15 mins?",
-   "yes_bid": 0.974,
-   "yes_ask": 0.975,
-   "no_bid": 0.025,
-   "no_ask": 0.026,
-   "volume": 65634.48,
+   "yes_bid": 0.978,
+   "yes_ask": 0.979,
+   "no_bid": 0.021,
+   "no_ask": 0.022,
+   "volume": 74768.84,
    "close_time": "2026-12-15T15:00:00Z",
-   "minutes_left": 6.5
+   "minutes_left": 5.4
   },
   {
    "ticker": "KXSOL15M-26DEC151000-00",
    "title": "SOL price up in next 15 mins?",
-   "yes_bid": 0.944,
-   "yes_ask": 0.949,
-   "no_bid": 0.051,
-   "no_ask": 0.056,
-   "volume": 19630.01,
+   "yes_bid": 0.952,
+   "yes_ask": 0.953,
+   "no_bid": 0.047,
+   "no_ask": 0.048,
+   "volume": 21967.11,
    "close_time": "2026-12-15T15:00:00Z",
-   "minutes_left": 6.5
+   "minutes_left": 5.4
   },
   {
    "ticker": "KXXRP15M-26DEC151000-00",
    "title": "XRP price up in next 15 mins?",
-   "yes_bid": 0.904,
-   "yes_ask": 0.905,
-   "no_bid": 0.095,
-   "no_ask": 0.096,
-   "volume": 19662.23,
+   "yes_bid": 0.917,
+   "yes_ask": 0.921,
+   "no_bid": 0.079,
+   "no_ask": 0.083,
+   "volume": 22043.18,
    "close_time": "2026-12-15T15:00:00Z",
-   "minutes_left": 6.5
+   "minutes_left": 5.4
   },
   {
    "ticker": "KXDOGE15M-26DEC151000-00",
@@ -63,9 +63,9 @@
    "yes_ask": 0.89,
    "no_bid": 0.11,
    "no_ask": 0.12,
-   "volume": 9150.83,
+   "volume": 10645.54,
    "close_time": "2026-12-15T15:00:00Z",
-   "minutes_left": 6.5
+   "minutes_left": 5.4
   }
  ]
 }
