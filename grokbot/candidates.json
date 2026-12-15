@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15T16:23:51Z",
+ "updated": "2026-12-15T16:24:54Z",
  "watchlist": {
   "series": [
    "KXBTC15M",
@@ -15,57 +15,57 @@
   {
    "ticker": "KXBTC15M-26DEC151130-30",
    "title": "BTC price up in next 15 mins?",
-   "yes_bid": 0.922,
-   "yes_ask": 0.923,
-   "no_bid": 0.077,
-   "no_ask": 0.078,
-   "volume": 1836113.38,
+   "yes_bid": 0.86,
+   "yes_ask": 0.87,
+   "no_bid": 0.13,
+   "no_ask": 0.14,
+   "volume": 2093667.18,
    "close_time": "2026-12-15T16:30:00Z",
-   "minutes_left": 6.1
+   "minutes_left": 5.1
   },
   {
    "ticker": "KXETH15M-26DEC151130-30",
    "title": "ETH price up in next 15 mins?",
-   "yes_bid": 0.991,
+   "yes_bid": 0.99,
    "yes_ask": 0.992,
    "no_bid": 0.008,
-   "no_ask": 0.009,
-   "volume": 72858.74,
+   "no_ask": 0.01,
+   "volume": 84108.62,
    "close_time": "2026-12-15T16:30:00Z",
-   "minutes_left": 6.1
+   "minutes_left": 5.1
   },
   {
    "ticker": "KXSOL15M-26DEC151130-30",
    "title": "SOL price up in next 15 mins?",
-   "yes_bid": 0.983,
-   "yes_ask": 0.985,
-   "no_bid": 0.015,
-   "no_ask": 0.017,
-   "volume": 28064.64,
+   "yes_bid": 0.987,
+   "yes_ask": 0.988,
+   "no_bid": 0.012,
+   "no_ask": 0.013,
+   "volume": 33938.05,
    "close_time": "2026-12-15T16:30:00Z",
-   "minutes_left": 6.1
+   "minutes_left": 5.1
   },
   {
    "ticker": "KXXRP15M-26DEC151130-30",
    "title": "XRP price up in next 15 mins?",
    "yes_bid": 0.908,
-   "yes_ask": 0.912,
-   "no_bid": 0.088,
+   "yes_ask": 0.91,
+   "no_bid": 0.09,
    "no_ask": 0.092,
-   "volume": 33489.45,
+   "volume": 43514.45,
    "close_time": "2026-12-15T16:30:00Z",
-   "minutes_left": 6.1
+   "minutes_left": 5.1
   },
   {
    "ticker": "KXDOGE15M-26DEC151130-30",
    "title": "DOGE price up in next 15 mins?",
-   "yes_bid": 0.969,
-   "yes_ask": 0.974,
-   "no_bid": 0.026,
-   "no_ask": 0.031,
-   "volume": 14251.04,
+   "yes_bid": 0.95,
+   "yes_ask": 0.954,
+   "no_bid": 0.046,
+   "no_ask": 0.05,
+   "volume": 16822.2,
    "close_time": "2026-12-15T16:30:00Z",
-   "minutes_left": 6.1
+   "minutes_left": 5.1
   }
  ]
 }
