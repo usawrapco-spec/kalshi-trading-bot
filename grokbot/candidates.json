@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T15:50:14Z",
+ "updated": "2026-12-16T15:51:17Z",
  "watchlist": {
   "series": [
    "KXBTC15M",
@@ -15,57 +15,57 @@
   {
    "ticker": "KXBTC15M-26DEC161100-00",
    "title": "BTC price up in next 15 mins?",
-   "yes_bid": 0.81,
-   "yes_ask": 0.82,
-   "no_bid": 0.18,
-   "no_ask": 0.19,
-   "volume": 1304600.75,
+   "yes_bid": 0.82,
+   "yes_ask": 0.83,
+   "no_bid": 0.17,
+   "no_ask": 0.18,
+   "volume": 1590070.73,
    "close_time": "2026-12-16T16:00:00Z",
-   "minutes_left": 9.8
+   "minutes_left": 8.7
   },
   {
    "ticker": "KXETH15M-26DEC161100-00",
    "title": "ETH price up in next 15 mins?",
-   "yes_bid": 0.85,
-   "yes_ask": 0.86,
-   "no_bid": 0.14,
-   "no_ask": 0.15,
-   "volume": 37268.58,
+   "yes_bid": 0.82,
+   "yes_ask": 0.83,
+   "no_bid": 0.17,
+   "no_ask": 0.18,
+   "volume": 43487.7,
    "close_time": "2026-12-16T16:00:00Z",
-   "minutes_left": 9.8
+   "minutes_left": 8.7
   },
   {
    "ticker": "KXSOL15M-26DEC161100-00",
    "title": "SOL price up in next 15 mins?",
-   "yes_bid": 0.58,
-   "yes_ask": 0.59,
-   "no_bid": 0.41,
-   "no_ask": 0.42,
-   "volume": 23097.71,
+   "yes_bid": 0.5,
+   "yes_ask": 0.51,
+   "no_bid": 0.49,
+   "no_ask": 0.5,
+   "volume": 29915.55,
    "close_time": "2026-12-16T16:00:00Z",
-   "minutes_left": 9.8
+   "minutes_left": 8.7
   },
   {
    "ticker": "KXXRP15M-26DEC161100-00",
    "title": "XRP price up in next 15 mins?",
-   "yes_bid": 0.71,
+   "yes_bid": 0.7,
    "yes_ask": 0.72,
    "no_bid": 0.28,
-   "no_ask": 0.29,
-   "volume": 15859.2,
+   "no_ask": 0.3,
+   "volume": 17784.68,
    "close_time": "2026-12-16T16:00:00Z",
-   "minutes_left": 9.8
+   "minutes_left": 8.7
   },
   {
    "ticker": "KXDOGE15M-26DEC161100-00",
    "title": "DOGE price up in next 15 mins?",
-   "yes_bid": 0.73,
-   "yes_ask": 0.74,
-   "no_bid": 0.26,
-   "no_ask": 0.27,
-   "volume": 8716.79,
+   "yes_bid": 0.71,
+   "yes_ask": 0.72,
+   "no_bid": 0.28,
+   "no_ask": 0.29,
+   "volume": 9709.67,
    "close_time": "2026-12-16T16:00:00Z",
-   "minutes_left": 9.8
+   "minutes_left": 8.7
   }
  ]
 }
