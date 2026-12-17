@@ -1,25 +1,26 @@
 # Grokbot — Kalshi paper trading (Grok-controlled, wide open)
 
-_Updated 2026-12-17T21:11:47Z · live Kalshi prices · paper money only_
+_Updated 2026-12-17T21:12:49Z · live Kalshi prices · paper money only_
 
 | Equity | Cash | Open value | Realized P&L | Closed trades | Win rate |
 |---|---|---|---|---|---|
-| **$31.91** | $29.20 | $2.71 | $-70.38 | 3250 | 10.6% |
+| **$32.06** | $29.13 | $2.94 | $-70.38 | 3250 | 10.6% |
 
 | Who | Closed trades | Win rate | Realized P&L | Open | Open value |
 |---|---|---|---|---|---|
-| AUTO | 3250 | 10.6% | $-70.38 | 4 | $2.71 |
+| AUTO | 3250 | 10.6% | $-70.38 | 5 | $2.94 |
 
 _Auto strategy: ON — Cheap longshot (the old winning config): BTC 15-min, buy $0.03-$0.20, hold to settle_
 
-## Open positions (4)
+## Open positions (5)
 
 | ID | Ticker | Side | Qty | Entry | Bid now | Unrealized | Min left | Note |
 |---|---|---|---|---|---|---|---|---|
-| auto_KXBTC15M-26DEC171615-15_no_1 | KXBTC15M-26DEC171615-15 | NO | 1 | $0.14 | $0.86 | $+0.71 | 3.2 | auto tranche 1 |
-| auto_KXBTC15M-26DEC171615-15_no_2 | KXBTC15M-26DEC171615-15 | NO | 1 | $0.09 | $0.86 | $+0.76 | 3.2 | auto tranche 2 |
-| auto_KXBTC15M-26DEC171615-15_no_3 | KXBTC15M-26DEC171615-15 | NO | 1 | $0.13 | $0.86 | $+0.72 | 3.2 | auto tranche 3 |
-| auto_KXBTC15M-26DEC171615-15_yes_1 | KXBTC15M-26DEC171615-15 | YES | 1 | $0.10 | $0.13 | $+0.02 | 3.2 | auto tranche 1 |
+| auto_KXBTC15M-26DEC171615-15_no_1 | KXBTC15M-26DEC171615-15 | NO | 1 | $0.14 | $0.94 | $+0.79 | 2.2 | auto tranche 1 |
+| auto_KXBTC15M-26DEC171615-15_no_2 | KXBTC15M-26DEC171615-15 | NO | 1 | $0.09 | $0.94 | $+0.83 | 2.2 | auto tranche 2 |
+| auto_KXBTC15M-26DEC171615-15_no_3 | KXBTC15M-26DEC171615-15 | NO | 1 | $0.13 | $0.94 | $+0.80 | 2.2 | auto tranche 3 |
+| auto_KXBTC15M-26DEC171615-15_yes_1 | KXBTC15M-26DEC171615-15 | YES | 1 | $0.10 | $0.06 | $-0.05 | 2.2 | auto tranche 1 |
+| auto_KXBTC15M-26DEC171615-15_yes_2 | KXBTC15M-26DEC171615-15 | YES | 1 | $0.06 | $0.06 | $-0.01 | 2.2 | auto tranche 2 |
 
 ## Recent closed trades
 
