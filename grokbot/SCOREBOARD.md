@@ -1,28 +1,28 @@
 # Grokbot — Kalshi paper trading (Grok-controlled, wide open)
 
-_Updated 2026-12-17T20:27:41Z · live Kalshi prices · paper money only_
+_Updated 2026-12-17T20:30:46Z · live Kalshi prices · paper money only_
 
 | Equity | Cash | Open value | Realized P&L | Closed trades | Win rate |
 |---|---|---|---|---|---|
-| **$29.98** | $29.98 | $0.00 | $-69.87 | 3246 | 10.6% |
+| **$29.98** | $29.98 | $0.00 | $-70.10 | 3248 | 10.6% |
 
 | Who | Closed trades | Win rate | Realized P&L | Open | Open value |
 |---|---|---|---|---|---|
-| AUTO | 3246 | 10.6% | $-69.87 | 2 | $0.00 |
+| AUTO | 3248 | 10.6% | $-70.10 | 0 | $0.00 |
 
 _Auto strategy: ON — Cheap longshot (the old winning config): BTC 15-min, buy $0.03-$0.20, hold to settle_
 
-## Open positions (2)
+## Open positions (0)
 
 | ID | Ticker | Side | Qty | Entry | Bid now | Unrealized | Min left | Note |
 |---|---|---|---|---|---|---|---|---|
-| auto_KXBTC15M-26DEC171530-30_no_1 | KXBTC15M-26DEC171530-30 | NO | 1 | $0.16 | $0.00 | $-0.17 | 2.3 | auto tranche 1 |
-| auto_KXBTC15M-26DEC171530-30_no_2 | KXBTC15M-26DEC171530-30 | NO | 1 | $0.05 | $0.00 | $-0.06 | 2.3 | auto tranche 2 |
 
 ## Recent closed trades
 
 | Ticker | Side | Qty | Entry | Exit | How | P&L | Note |
 |---|---|---|---|---|---|---|---|
+| KXBTC15M-26DEC171530-30 | NO | 1 | $0.16 | $0.00 | settled yes | $-0.17 | auto tranche 1 |
+| KXBTC15M-26DEC171530-30 | NO | 1 | $0.05 | $0.00 | settled yes | $-0.06 | auto tranche 2 |
 | KXBTC15M-26DEC171515-15 | YES | 1 | $0.15 | $0.00 | settled no | $-0.16 | auto tranche 1 |
 | KXBTC15M-26DEC171515-15 | YES | 1 | $0.16 | $0.00 | settled no | $-0.17 | auto tranche 2 |
 | KXBTC15M-26DEC171515-15 | YES | 1 | $0.18 | $0.00 | settled no | $-0.20 | auto tranche 3 |
@@ -46,8 +46,6 @@ _Auto strategy: ON — Cheap longshot (the old winning config): BTC 15-min, buy 
 | KXBTC15M-26DEC171330-30 | YES | 1 | $0.09 | $0.00 | settled no | $-0.10 | auto tranche 4 |
 | KXBTC15M-26DEC171315-15 | NO | 1 | $0.12 | $0.00 | settled yes | $-0.13 | auto tranche 1 |
 | KXBTC15M-26DEC171300-00 | NO | 1 | $0.06 | $0.00 | settled yes | $-0.07 | auto tranche 1 |
-| KXBTC15M-26DEC171230-30 | NO | 1 | $0.11 | $0.00 | settled yes | $-0.12 | auto tranche 1 |
-| KXBTC15M-26DEC171230-30 | NO | 1 | $0.04 | $0.00 | settled yes | $-0.05 | auto tranche 2 |
 
 ## Recent commands
 
