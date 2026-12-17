@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T17:03:20Z",
+ "updated": "2026-12-17T17:04:22Z",
  "watchlist": {
   "series": [
    "KXBTC15M",
@@ -15,24 +15,24 @@
   {
    "ticker": "KXBTC15M-26DEC171215-15",
    "title": "BTC price up in next 15 mins?",
-   "yes_bid": 0.903,
-   "yes_ask": 0.904,
-   "no_bid": 0.096,
-   "no_ask": 0.097,
-   "volume": 1423604.72,
+   "yes_bid": 0.918,
+   "yes_ask": 0.919,
+   "no_bid": 0.081,
+   "no_ask": 0.082,
+   "volume": 1573287.29,
    "close_time": "2026-12-17T17:15:00Z",
-   "minutes_left": 11.7
+   "minutes_left": 10.6
   },
   {
    "ticker": "KXETH15M-26DEC171215-15",
    "title": "ETH price up in next 15 mins?",
-   "yes_bid": 0.902,
-   "yes_ask": 0.903,
-   "no_bid": 0.097,
-   "no_ask": 0.098,
-   "volume": 32516.54,
+   "yes_bid": 0.922,
+   "yes_ask": 0.923,
+   "no_bid": 0.077,
+   "no_ask": 0.078,
+   "volume": 43171.65,
    "close_time": "2026-12-17T17:15:00Z",
-   "minutes_left": 11.7
+   "minutes_left": 10.6
   },
   {
    "ticker": "KXSOL15M-26DEC171215-15",
@@ -41,31 +41,31 @@
    "yes_ask": 0.85,
    "no_bid": 0.15,
    "no_ask": 0.16,
-   "volume": 7863.34,
+   "volume": 10395.8,
    "close_time": "2026-12-17T17:15:00Z",
-   "minutes_left": 11.7
+   "minutes_left": 10.6
   },
   {
    "ticker": "KXXRP15M-26DEC171215-15",
    "title": "XRP price up in next 15 mins?",
-   "yes_bid": 0.76,
-   "yes_ask": 0.77,
-   "no_bid": 0.23,
-   "no_ask": 0.24,
-   "volume": 13808.76,
+   "yes_bid": 0.78,
+   "yes_ask": 0.79,
+   "no_bid": 0.21,
+   "no_ask": 0.22,
+   "volume": 16414.39,
    "close_time": "2026-12-17T17:15:00Z",
-   "minutes_left": 11.7
+   "minutes_left": 10.6
   },
   {
    "ticker": "KXDOGE15M-26DEC171215-15",
    "title": "DOGE price up in next 15 mins?",
-   "yes_bid": 0.71,
-   "yes_ask": 0.72,
-   "no_bid": 0.28,
-   "no_ask": 0.29,
-   "volume": 14636.7,
+   "yes_bid": 0.73,
+   "yes_ask": 0.74,
+   "no_bid": 0.26,
+   "no_ask": 0.27,
+   "volume": 16367.97,
    "close_time": "2026-12-17T17:15:00Z",
-   "minutes_left": 11.7
+   "minutes_left": 10.6
   }
  ]
 }
