@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T19:57:29Z",
+ "updated": "2026-12-18T19:57:33Z",
  "watchlist": {
   "series": [
    "KXBTC15M",
@@ -12,6 +12,17 @@
  },
  "count": 5,
  "markets": [
+  {
+   "ticker": "KXDOGE15M-26DEC181500-00",
+   "title": "DOGE price up in next 15 mins?",
+   "yes_bid": 0.13,
+   "yes_ask": 0.14,
+   "no_bid": 0.86,
+   "no_ask": 0.87,
+   "volume": 67018.34,
+   "close_time": "2026-12-18T20:00:00Z",
+   "minutes_left": 2.4
+  },
   {
    "ticker": "KXBTC15M-26DEC181500-00",
    "title": "BTC price up in next 15 mins?",
@@ -53,17 +64,6 @@
    "no_bid": 0.78,
    "no_ask": 0.79,
    "volume": 105578.93,
-   "close_time": "2026-12-18T20:00:00Z",
-   "minutes_left": 2.5
-  },
-  {
-   "ticker": "KXDOGE15M-26DEC181500-00",
-   "title": "DOGE price up in next 15 mins?",
-   "yes_bid": 0.13,
-   "yes_ask": 0.14,
-   "no_bid": 0.86,
-   "no_ask": 0.87,
-   "volume": 67018.34,
    "close_time": "2026-12-18T20:00:00Z",
    "minutes_left": 2.5
   }
