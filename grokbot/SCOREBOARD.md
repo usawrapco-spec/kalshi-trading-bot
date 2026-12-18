@@ -1,30 +1,30 @@
 # Grokbot — Kalshi paper trading (Grok-controlled, wide open)
 
-_Updated 2026-12-18T22:29:27Z · live Kalshi prices · paper money only_
+_Updated 2026-12-18T22:30:29Z · live Kalshi prices · paper money only_
 
 | Equity | Cash | Open value | Realized P&L | Closed trades | Win rate |
 |---|---|---|---|---|---|
-| **$39.76** | $38.76 | $1.00 | $-60.64 | 3578 | 11.0% |
+| **$39.76** | $39.76 | $0.00 | $-60.30 | 3582 | 11.0% |
 
 | Who | Closed trades | Win rate | Realized P&L | Open | Open value |
 |---|---|---|---|---|---|
-| AUTO | 3578 | 11.0% | $-60.64 | 4 | $1.00 |
+| AUTO | 3582 | 11.0% | $-60.30 | 0 | $0.00 |
 
 _Auto strategy: ON — Cheap longshot (the old winning config): BTC 15-min, buy $0.03-$0.20, hold to settle_
 
-## Open positions (4)
+## Open positions (0)
 
 | ID | Ticker | Side | Qty | Entry | Bid now | Unrealized | Min left | Note |
 |---|---|---|---|---|---|---|---|---|
-| auto_KXBTC15M-26DEC181730-30_no_1 | KXBTC15M-26DEC181730-30 | NO | 1 | $0.20 | $1.00 | $+0.78 | 0.5 | auto tranche 1 |
-| auto_KXBTC15M-26DEC181730-30_yes_1 | KXBTC15M-26DEC181730-30 | YES | 1 | $0.17 | — | $-0.18 | 0.5 | auto tranche 1 |
-| auto_KXBTC15M-26DEC181730-30_yes_2 | KXBTC15M-26DEC181730-30 | YES | 1 | $0.15 | — | $-0.16 | 0.5 | auto tranche 2 |
-| auto_KXBTC15M-26DEC181730-30_yes_3 | KXBTC15M-26DEC181730-30 | YES | 1 | $0.09 | — | $-0.10 | 0.5 | auto tranche 3 |
 
 ## Recent closed trades
 
 | Ticker | Side | Qty | Entry | Exit | How | P&L | Note |
 |---|---|---|---|---|---|---|---|
+| KXBTC15M-26DEC181730-30 | NO | 1 | $0.20 | $1.00 | settled no | $+0.78 | auto tranche 1 |
+| KXBTC15M-26DEC181730-30 | YES | 1 | $0.17 | $0.00 | settled no | $-0.18 | auto tranche 1 |
+| KXBTC15M-26DEC181730-30 | YES | 1 | $0.15 | $0.00 | settled no | $-0.16 | auto tranche 2 |
+| KXBTC15M-26DEC181730-30 | YES | 1 | $0.09 | $0.00 | settled no | $-0.10 | auto tranche 3 |
 | KXBTC15M-26DEC181715-15 | YES | 1 | $0.15 | $0.00 | settled no | $-0.16 | auto tranche 1 |
 | KXBTC15M-26DEC181700-00 | YES | 1 | $0.12 | $1.00 | settled yes | $+0.87 | auto tranche 1 |
 | KXBTC15M-26DEC181700-00 | YES | 1 | $0.13 | $1.00 | settled yes | $+0.86 | auto tranche 2 |
@@ -46,10 +46,6 @@ _Auto strategy: ON — Cheap longshot (the old winning config): BTC 15-min, buy 
 | KXBTC15M-26DEC181615-15 | YES | 1 | $0.04 | $0.00 | settled no | $-0.05 | auto tranche 5 |
 | KXBTC15M-26DEC181600-00 | NO | 1 | $0.20 | $0.00 | settled yes | $-0.22 | auto tranche 1 |
 | KXBTC15M-26DEC181600-00 | NO | 1 | $0.13 | $0.00 | settled yes | $-0.14 | auto tranche 2 |
-| KXBTC15M-26DEC181600-00 | NO | 1 | $0.08 | $0.00 | settled yes | $-0.09 | auto tranche 3 |
-| KXBTC15M-26DEC181545-45 | YES | 1 | $0.03 | $0.00 | settled no | $-0.04 | auto tranche 1 |
-| KXBTC15M-26DEC181500-00 | YES | 1 | $0.18 | $1.00 | settled yes | $+0.80 | auto tranche 1 |
-| KXBTC15M-26DEC181500-00 | YES | 1 | $0.16 | $1.00 | settled yes | $+0.83 | auto tranche 2 |
 
 ## Recent commands
 
