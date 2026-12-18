@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T14:50:28Z",
+ "updated": "2026-12-18T14:51:31Z",
  "watchlist": {
   "series": [
    "KXBTC15M",
@@ -15,24 +15,24 @@
   {
    "ticker": "KXBTC15M-26DEC181000-00",
    "title": "BTC price up in next 15 mins?",
-   "yes_bid": 0.933,
-   "yes_ask": 0.934,
-   "no_bid": 0.066,
-   "no_ask": 0.067,
-   "volume": 1616149.39,
+   "yes_bid": 0.89,
+   "yes_ask": 0.9,
+   "no_bid": 0.1,
+   "no_ask": 0.11,
+   "volume": 1822890.19,
    "close_time": "2026-12-18T15:00:00Z",
-   "minutes_left": 9.5
+   "minutes_left": 8.5
   },
   {
    "ticker": "KXETH15M-26DEC181000-00",
    "title": "ETH price up in next 15 mins?",
-   "yes_bid": 0.966,
-   "yes_ask": 0.968,
-   "no_bid": 0.032,
-   "no_ask": 0.034,
-   "volume": 97539.06,
+   "yes_bid": 0.959,
+   "yes_ask": 0.96,
+   "no_bid": 0.04,
+   "no_ask": 0.041,
+   "volume": 110017.96,
    "close_time": "2026-12-18T15:00:00Z",
-   "minutes_left": 9.5
+   "minutes_left": 8.5
   },
   {
    "ticker": "KXSOL15M-26DEC181000-00",
@@ -41,31 +41,31 @@
    "yes_ask": 0.965,
    "no_bid": 0.035,
    "no_ask": 0.036,
-   "volume": 19177.02,
+   "volume": 24842.88,
    "close_time": "2026-12-18T15:00:00Z",
-   "minutes_left": 9.5
+   "minutes_left": 8.5
   },
   {
    "ticker": "KXXRP15M-26DEC181000-00",
    "title": "XRP price up in next 15 mins?",
-   "yes_bid": 0.979,
-   "yes_ask": 0.98,
-   "no_bid": 0.02,
-   "no_ask": 0.021,
-   "volume": 44760.69,
+   "yes_bid": 0.981,
+   "yes_ask": 0.982,
+   "no_bid": 0.018,
+   "no_ask": 0.019,
+   "volume": 54080.45,
    "close_time": "2026-12-18T15:00:00Z",
-   "minutes_left": 9.5
+   "minutes_left": 8.5
   },
   {
    "ticker": "KXDOGE15M-26DEC181000-00",
    "title": "DOGE price up in next 15 mins?",
-   "yes_bid": 0.971,
-   "yes_ask": 0.973,
-   "no_bid": 0.027,
-   "no_ask": 0.029,
-   "volume": 15464.0,
+   "yes_bid": 0.942,
+   "yes_ask": 0.943,
+   "no_bid": 0.057,
+   "no_ask": 0.058,
+   "volume": 18317.36,
    "close_time": "2026-12-18T15:00:00Z",
-   "minutes_left": 9.5
+   "minutes_left": 8.5
   }
  ]
 }
