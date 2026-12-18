@@ -1,21 +1,22 @@
 # Grokbot — Kalshi paper trading (Grok-controlled, wide open)
 
-_Updated 2026-12-18T22:09:05Z · live Kalshi prices · paper money only_
+_Updated 2026-12-18T22:11:07Z · live Kalshi prices · paper money only_
 
 | Equity | Cash | Open value | Realized P&L | Closed trades | Win rate |
 |---|---|---|---|---|---|
-| **$39.58** | $39.58 | $0.00 | $-60.48 | 3577 | 11.0% |
+| **$39.56** | $39.42 | $0.14 | $-60.48 | 3577 | 11.0% |
 
 | Who | Closed trades | Win rate | Realized P&L | Open | Open value |
 |---|---|---|---|---|---|
-| AUTO | 3577 | 11.0% | $-60.48 | 0 | $0.00 |
+| AUTO | 3577 | 11.0% | $-60.48 | 1 | $0.14 |
 
 _Auto strategy: ON — Cheap longshot (the old winning config): BTC 15-min, buy $0.03-$0.20, hold to settle_
 
-## Open positions (0)
+## Open positions (1)
 
 | ID | Ticker | Side | Qty | Entry | Bid now | Unrealized | Min left | Note |
 |---|---|---|---|---|---|---|---|---|
+| auto_KXBTC15M-26DEC181715-15_yes_1 | KXBTC15M-26DEC181715-15 | YES | 1 | $0.15 | $0.14 | $-0.02 | 3.9 | auto tranche 1 |
 
 ## Recent closed trades
 
