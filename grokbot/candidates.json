@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T18:22:31Z",
+ "updated": "2026-12-18T18:23:33Z",
  "watchlist": {
   "series": [
    "KXBTC15M",
@@ -15,24 +15,24 @@
   {
    "ticker": "KXBTC15M-26DEC181330-30",
    "title": "BTC price up in next 15 mins?",
-   "yes_bid": 0.86,
-   "yes_ask": 0.87,
-   "no_bid": 0.13,
-   "no_ask": 0.14,
-   "volume": 1524917.07,
+   "yes_bid": 0.942,
+   "yes_ask": 0.943,
+   "no_bid": 0.057,
+   "no_ask": 0.058,
+   "volume": 1779853.73,
    "close_time": "2026-12-18T18:30:00Z",
-   "minutes_left": 7.5
+   "minutes_left": 6.4
   },
   {
    "ticker": "KXETH15M-26DEC181330-30",
    "title": "ETH price up in next 15 mins?",
-   "yes_bid": 0.89,
-   "yes_ask": 0.9,
-   "no_bid": 0.1,
-   "no_ask": 0.11,
-   "volume": 40844.27,
+   "yes_bid": 0.951,
+   "yes_ask": 0.952,
+   "no_bid": 0.048,
+   "no_ask": 0.049,
+   "volume": 55940.81,
    "close_time": "2026-12-18T18:30:00Z",
-   "minutes_left": 7.5
+   "minutes_left": 6.4
   },
   {
    "ticker": "KXSOL15M-26DEC181330-30",
@@ -41,31 +41,31 @@
    "yes_ask": 0.89,
    "no_bid": 0.11,
    "no_ask": 0.12,
-   "volume": 12049.33,
+   "volume": 12928.55,
    "close_time": "2026-12-18T18:30:00Z",
-   "minutes_left": 7.5
+   "minutes_left": 6.4
   },
   {
    "ticker": "KXXRP15M-26DEC181330-30",
    "title": "XRP price up in next 15 mins?",
-   "yes_bid": 0.907,
-   "yes_ask": 0.908,
-   "no_bid": 0.092,
-   "no_ask": 0.093,
-   "volume": 45594.05,
+   "yes_bid": 0.977,
+   "yes_ask": 0.978,
+   "no_bid": 0.022,
+   "no_ask": 0.023,
+   "volume": 61310.25,
    "close_time": "2026-12-18T18:30:00Z",
-   "minutes_left": 7.5
+   "minutes_left": 6.4
   },
   {
    "ticker": "KXDOGE15M-26DEC181330-30",
    "title": "DOGE price up in next 15 mins?",
-   "yes_bid": 0.953,
-   "yes_ask": 0.958,
-   "no_bid": 0.042,
-   "no_ask": 0.047,
-   "volume": 29609.6,
+   "yes_bid": 0.984,
+   "yes_ask": 0.986,
+   "no_bid": 0.014,
+   "no_ask": 0.016,
+   "volume": 37107.02,
    "close_time": "2026-12-18T18:30:00Z",
-   "minutes_left": 7.5
+   "minutes_left": 6.4
   }
  ]
 }
