@@ -1,23 +1,24 @@
 # Grokbot — Kalshi paper trading (Grok-controlled, wide open)
 
-_Updated 2026-12-19T00:06:57Z · live Kalshi prices · paper money only_
+_Updated 2026-12-19T00:07:59Z · live Kalshi prices · paper money only_
 
 | Equity | Cash | Open value | Realized P&L | Closed trades | Win rate |
 |---|---|---|---|---|---|
-| **$45.36** | $45.06 | $0.30 | $-54.74 | 3600 | 11.2% |
+| **$45.22** | $44.93 | $0.28 | $-54.74 | 3600 | 11.2% |
 
 | Who | Closed trades | Win rate | Realized P&L | Open | Open value |
 |---|---|---|---|---|---|
-| AUTO | 3600 | 11.2% | $-54.74 | 2 | $0.30 |
+| AUTO | 3600 | 11.2% | $-54.74 | 3 | $0.27 |
 
 _Auto strategy: ON — Cheap longshot (the old winning config): BTC 15-min, buy $0.03-$0.20, hold to settle_
 
-## Open positions (2)
+## Open positions (3)
 
 | ID | Ticker | Side | Qty | Entry | Bid now | Unrealized | Min left | Note |
 |---|---|---|---|---|---|---|---|---|
-| auto_KXBTC15M-26DEC181915-15_no_1 | KXBTC15M-26DEC181915-15 | NO | 1 | $0.13 | $0.15 | $+0.01 | 8.0 | auto tranche 1 |
-| auto_KXBTC15M-26DEC181915-15_no_2 | KXBTC15M-26DEC181915-15 | NO | 1 | $0.11 | $0.15 | $+0.03 | 8.0 | auto tranche 2 |
+| auto_KXBTC15M-26DEC181915-15_no_1 | KXBTC15M-26DEC181915-15 | NO | 1 | $0.13 | $0.09 | $-0.05 | 7.0 | auto tranche 1 |
+| auto_KXBTC15M-26DEC181915-15_no_2 | KXBTC15M-26DEC181915-15 | NO | 1 | $0.11 | $0.09 | $-0.03 | 7.0 | auto tranche 2 |
+| auto_KXBTC15M-26DEC181915-15_no_3 | KXBTC15M-26DEC181915-15 | NO | 1 | $0.12 | $0.09 | $-0.04 | 7.0 | auto tranche 3 |
 
 ## Recent closed trades
 
