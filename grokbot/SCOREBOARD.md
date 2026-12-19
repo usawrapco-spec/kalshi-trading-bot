@@ -1,25 +1,26 @@
 # Grokbot — Kalshi paper trading (Grok-controlled, wide open)
 
-_Updated 2026-12-19T12:26:54Z · live Kalshi prices · paper money only_
+_Updated 2026-12-19T12:27:56Z · live Kalshi prices · paper money only_
 
 | Equity | Cash | Open value | Realized P&L | Closed trades | Win rate |
 |---|---|---|---|---|---|
-| **$43.58** | $42.70 | $0.88 | $-56.69 | 3753 | 11.2% |
+| **$43.04** | $42.57 | $0.47 | $-56.69 | 3753 | 11.2% |
 
 | Who | Closed trades | Win rate | Realized P&L | Open | Open value |
 |---|---|---|---|---|---|
-| AUTO | 3753 | 11.2% | $-56.69 | 4 | $0.88 |
+| AUTO | 3753 | 11.2% | $-56.69 | 5 | $0.49 |
 
 _Auto strategy: ON — Cheap longshot (the old winning config): BTC 15-min, buy $0.03-$0.20, hold to settle_
 
-## Open positions (4)
+## Open positions (5)
 
 | ID | Ticker | Side | Qty | Entry | Bid now | Unrealized | Min left | Note |
 |---|---|---|---|---|---|---|---|---|
-| auto_KXBTC15M-26DEC190730-30_yes_1 | KXBTC15M-26DEC190730-30 | YES | 1 | $0.20 | $0.22 | $+0.00 | 3.1 | auto tranche 1 |
-| auto_KXBTC15M-26DEC190730-30_yes_2 | KXBTC15M-26DEC190730-30 | YES | 1 | $0.16 | $0.22 | $+0.05 | 3.1 | auto tranche 2 |
-| auto_KXBTC15M-26DEC190730-30_yes_3 | KXBTC15M-26DEC190730-30 | YES | 1 | $0.11 | $0.22 | $+0.10 | 3.1 | auto tranche 3 |
-| auto_KXBTC15M-26DEC190730-30_yes_4 | KXBTC15M-26DEC190730-30 | YES | 1 | $0.18 | $0.22 | $+0.02 | 3.1 | auto tranche 4 |
+| auto_KXBTC15M-26DEC190730-30_yes_1 | KXBTC15M-26DEC190730-30 | YES | 1 | $0.20 | $0.10 | $-0.12 | 2.1 | auto tranche 1 |
+| auto_KXBTC15M-26DEC190730-30_yes_2 | KXBTC15M-26DEC190730-30 | YES | 1 | $0.16 | $0.10 | $-0.08 | 2.1 | auto tranche 2 |
+| auto_KXBTC15M-26DEC190730-30_yes_3 | KXBTC15M-26DEC190730-30 | YES | 1 | $0.11 | $0.10 | $-0.02 | 2.1 | auto tranche 3 |
+| auto_KXBTC15M-26DEC190730-30_yes_4 | KXBTC15M-26DEC190730-30 | YES | 1 | $0.18 | $0.10 | $-0.10 | 2.1 | auto tranche 4 |
+| auto_KXBTC15M-26DEC190730-30_yes_5 | KXBTC15M-26DEC190730-30 | YES | 1 | $0.12 | $0.10 | $-0.04 | 2.1 | auto tranche 5 |
 
 ## Recent closed trades
 
