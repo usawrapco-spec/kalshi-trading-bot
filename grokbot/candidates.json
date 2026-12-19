@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T08:59:42Z",
+ "updated": "2026-12-19T09:00:44Z",
  "watchlist": {
   "series": [
    "KXBTC15M",
@@ -19,9 +19,9 @@
    "yes_ask": 0.001,
    "no_bid": 0.999,
    "no_ask": 1.0,
-   "volume": 4396985.7,
+   "volume": 4619623.2,
    "close_time": "2026-12-19T09:00:00Z",
-   "minutes_left": 0.3
+   "minutes_left": -0.7
   },
   {
    "ticker": "KXETH15M-26DEC190400-00",
@@ -30,42 +30,42 @@
    "yes_ask": 0.001,
    "no_bid": 0.999,
    "no_ask": 1.0,
-   "volume": 206146.55,
+   "volume": 215443.98,
    "close_time": "2026-12-19T09:00:00Z",
-   "minutes_left": 0.3
+   "minutes_left": -0.7
   },
   {
-   "ticker": "KXSOL15M-26DEC190400-00",
+   "ticker": "KXSOL15M-26DEC190415-15",
    "title": "SOL price up in next 15 mins?",
-   "yes_bid": 0.0,
-   "yes_ask": 0.001,
-   "no_bid": 0.999,
-   "no_ask": 1.0,
-   "volume": 155770.63,
-   "close_time": "2026-12-19T09:00:00Z",
-   "minutes_left": 0.3
+   "yes_bid": 0.6,
+   "yes_ask": 0.61,
+   "no_bid": 0.39,
+   "no_ask": 0.4,
+   "volume": 990.77,
+   "close_time": "2026-12-19T09:15:00Z",
+   "minutes_left": 14.3
   },
   {
-   "ticker": "KXXRP15M-26DEC190400-00",
+   "ticker": "KXXRP15M-26DEC190415-15",
    "title": "XRP price up in next 15 mins?",
-   "yes_bid": 0.0,
-   "yes_ask": 0.001,
-   "no_bid": 0.999,
-   "no_ask": 1.0,
-   "volume": 121369.55,
-   "close_time": "2026-12-19T09:00:00Z",
-   "minutes_left": 0.3
+   "yes_bid": 0.55,
+   "yes_ask": 0.56,
+   "no_bid": 0.44,
+   "no_ask": 0.45,
+   "volume": 2045.65,
+   "close_time": "2026-12-19T09:15:00Z",
+   "minutes_left": 14.3
   },
   {
-   "ticker": "KXDOGE15M-26DEC190400-00",
+   "ticker": "KXDOGE15M-26DEC190415-15",
    "title": "DOGE price up in next 15 mins?",
-   "yes_bid": 0.008,
-   "yes_ask": 0.016,
-   "no_bid": 0.984,
-   "no_ask": 0.992,
-   "volume": 140585.4,
-   "close_time": "2026-12-19T09:00:00Z",
-   "minutes_left": 0.3
+   "yes_bid": 0.59,
+   "yes_ask": 0.6,
+   "no_bid": 0.4,
+   "no_ask": 0.41,
+   "volume": 799.17,
+   "close_time": "2026-12-19T09:15:00Z",
+   "minutes_left": 14.3
   }
  ]
 }
