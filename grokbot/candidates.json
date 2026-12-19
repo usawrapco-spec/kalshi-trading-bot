@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T05:00:30Z",
+ "updated": "2026-12-19T05:01:33Z",
  "watchlist": {
   "series": [
    "KXBTC15M",
@@ -13,59 +13,59 @@
  "count": 5,
  "markets": [
   {
-   "ticker": "KXBTC15M-26DEC190000-00",
-   "title": "BTC price up in next 15 mins?",
-   "yes_bid": 0.0,
-   "yes_ask": 0.001,
-   "no_bid": 0.999,
-   "no_ask": 1.0,
-   "volume": 6648807.44,
-   "close_time": "2026-12-19T05:00:00Z",
-   "minutes_left": -0.5
-  },
-  {
-   "ticker": "KXETH15M-26DEC190000-00",
-   "title": "ETH price up in next 15 mins?",
-   "yes_bid": 0.999,
-   "yes_ask": 1.0,
-   "no_bid": 0.0,
-   "no_ask": 0.001,
-   "volume": 242409.46,
-   "close_time": "2026-12-19T05:00:00Z",
-   "minutes_left": -0.5
-  },
-  {
-   "ticker": "KXSOL15M-26DEC190000-00",
-   "title": "SOL price up in next 15 mins?",
-   "yes_bid": 0.999,
-   "yes_ask": 1.0,
-   "no_bid": 0.0,
-   "no_ask": 0.001,
-   "volume": 218323.57,
-   "close_time": "2026-12-19T05:00:00Z",
-   "minutes_left": -0.5
-  },
-  {
-   "ticker": "KXXRP15M-26DEC190000-00",
+   "ticker": "KXXRP15M-26DEC190015-15",
    "title": "XRP price up in next 15 mins?",
-   "yes_bid": 0.0,
-   "yes_ask": 0.001,
-   "no_bid": 0.999,
-   "no_ask": 1.0,
-   "volume": 337694.69,
-   "close_time": "2026-12-19T05:00:00Z",
-   "minutes_left": -0.5
+   "yes_bid": 0.35,
+   "yes_ask": 0.36,
+   "no_bid": 0.64,
+   "no_ask": 0.65,
+   "volume": 8105.18,
+   "close_time": "2026-12-19T05:15:00Z",
+   "minutes_left": 13.4
   },
   {
-   "ticker": "KXDOGE15M-26DEC190000-00",
+   "ticker": "KXDOGE15M-26DEC190015-15",
    "title": "DOGE price up in next 15 mins?",
-   "yes_bid": 0.0,
-   "yes_ask": 0.001,
-   "no_bid": 0.999,
-   "no_ask": 1.0,
-   "volume": 137623.46,
-   "close_time": "2026-12-19T05:00:00Z",
-   "minutes_left": -0.5
+   "yes_bid": 0.38,
+   "yes_ask": 0.39,
+   "no_bid": 0.61,
+   "no_ask": 0.62,
+   "volume": 6760.72,
+   "close_time": "2026-12-19T05:15:00Z",
+   "minutes_left": 13.4
+  },
+  {
+   "ticker": "KXBTC15M-26DEC190015-15",
+   "title": "BTC price up in next 15 mins?",
+   "yes_bid": 0.34,
+   "yes_ask": 0.35,
+   "no_bid": 0.65,
+   "no_ask": 0.66,
+   "volume": 715371.83,
+   "close_time": "2026-12-19T05:15:00Z",
+   "minutes_left": 13.5
+  },
+  {
+   "ticker": "KXETH15M-26DEC190015-15",
+   "title": "ETH price up in next 15 mins?",
+   "yes_bid": 0.4,
+   "yes_ask": 0.41,
+   "no_bid": 0.59,
+   "no_ask": 0.6,
+   "volume": 11070.93,
+   "close_time": "2026-12-19T05:15:00Z",
+   "minutes_left": 13.5
+  },
+  {
+   "ticker": "KXSOL15M-26DEC190015-15",
+   "title": "SOL price up in next 15 mins?",
+   "yes_bid": 0.35,
+   "yes_ask": 0.37,
+   "no_bid": 0.63,
+   "no_ask": 0.65,
+   "volume": 2983.9,
+   "close_time": "2026-12-19T05:15:00Z",
+   "minutes_left": 13.5
   }
  ]
 }
