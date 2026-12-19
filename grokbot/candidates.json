@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T08:10:24Z",
+ "updated": "2026-12-19T08:11:27Z",
  "watchlist": {
   "series": [
    "KXBTC15M",
@@ -13,59 +13,59 @@
  "count": 5,
  "markets": [
   {
-   "ticker": "KXBTC15M-26DEC190315-15",
-   "title": "BTC price up in next 15 mins?",
-   "yes_bid": 0.921,
-   "yes_ask": 0.922,
-   "no_bid": 0.078,
-   "no_ask": 0.079,
-   "volume": 2560608.05,
-   "close_time": "2026-12-19T08:15:00Z",
-   "minutes_left": 4.6
-  },
-  {
    "ticker": "KXETH15M-26DEC190315-15",
    "title": "ETH price up in next 15 mins?",
-   "yes_bid": 0.959,
-   "yes_ask": 0.96,
-   "no_bid": 0.04,
-   "no_ask": 0.041,
-   "volume": 132861.93,
+   "yes_bid": 0.98,
+   "yes_ask": 0.981,
+   "no_bid": 0.019,
+   "no_ask": 0.02,
+   "volume": 159180.68,
    "close_time": "2026-12-19T08:15:00Z",
-   "minutes_left": 4.6
+   "minutes_left": 3.5
   },
   {
    "ticker": "KXSOL15M-26DEC190315-15",
    "title": "SOL price up in next 15 mins?",
-   "yes_bid": 0.932,
-   "yes_ask": 0.933,
-   "no_bid": 0.067,
-   "no_ask": 0.068,
-   "volume": 60731.12,
+   "yes_bid": 0.955,
+   "yes_ask": 0.956,
+   "no_bid": 0.044,
+   "no_ask": 0.045,
+   "volume": 76501.63,
    "close_time": "2026-12-19T08:15:00Z",
-   "minutes_left": 4.6
+   "minutes_left": 3.5
   },
   {
    "ticker": "KXXRP15M-26DEC190315-15",
    "title": "XRP price up in next 15 mins?",
-   "yes_bid": 0.89,
-   "yes_ask": 0.903,
-   "no_bid": 0.097,
-   "no_ask": 0.11,
-   "volume": 92352.43,
+   "yes_bid": 0.86,
+   "yes_ask": 0.87,
+   "no_bid": 0.13,
+   "no_ask": 0.14,
+   "volume": 114206.84,
    "close_time": "2026-12-19T08:15:00Z",
-   "minutes_left": 4.6
+   "minutes_left": 3.5
   },
   {
    "ticker": "KXDOGE15M-26DEC190315-15",
    "title": "DOGE price up in next 15 mins?",
-   "yes_bid": 0.976,
-   "yes_ask": 0.977,
-   "no_bid": 0.023,
-   "no_ask": 0.024,
-   "volume": 34687.23,
+   "yes_bid": 0.994,
+   "yes_ask": 0.995,
+   "no_bid": 0.005,
+   "no_ask": 0.006,
+   "volume": 43964.59,
    "close_time": "2026-12-19T08:15:00Z",
-   "minutes_left": 4.6
+   "minutes_left": 3.5
+  },
+  {
+   "ticker": "KXBTC15M-26DEC190315-15",
+   "title": "BTC price up in next 15 mins?",
+   "yes_bid": 0.87,
+   "yes_ask": 0.88,
+   "no_bid": 0.12,
+   "no_ask": 0.13,
+   "volume": 2909340.47,
+   "close_time": "2026-12-19T08:15:00Z",
+   "minutes_left": 3.6
   }
  ]
 }
